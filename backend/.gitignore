@@ -1,0 +1,15 @@
+# Local secrets and Firebase credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+firebase-service-account.json
+firebase-service-account*.json
+*firebase-adminsdk*.json
+
+# Python virtual environment and bytecode caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/

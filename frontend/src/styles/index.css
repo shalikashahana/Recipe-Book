@@ -1,0 +1,361 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* ==========================================================================
+   Connect CSS Design Tokens to Tailwind CSS v4 (@theme)
+   ========================================================================== */
+@theme inline {
+  /* Colors */
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-card: var(--color-card);
+  --color-ink: var(--color-ink);
+  --color-muted: var(--color-muted);
+  --color-line: var(--color-line);
+  --color-line-strong: var(--color-line-strong);
+
+  --color-accent: var(--color-accent);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-action: var(--color-action);
+  --color-action-ink: var(--color-action-ink);
+
+  --color-green: var(--color-green);
+  --color-green-soft: var(--color-green-soft);
+  --color-green-ink: var(--color-green-ink);
+
+  --color-yellow: var(--color-yellow);
+  --color-yellow-soft: var(--color-yellow-soft);
+  --color-yellow-ink: var(--color-yellow-ink);
+
+  --color-error: var(--color-error);
+  --color-error-soft: var(--color-error-soft);
+
+  --color-dish-biryani: var(--color-dish-biryani);
+  --color-dish-pizza: var(--color-dish-pizza);
+  --color-dish-burger: var(--color-dish-burger);
+  --color-dish-butter-chicken: var(--color-dish-butter-chicken);
+  --color-dish-chicken-65: var(--color-dish-chicken-65);
+  --color-dish-ramen: var(--color-dish-ramen);
+
+  /* Typography */
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  /* Spacing: 4px base unit + semantic token aliases (4, 8, 16, 24, 32, 48, 64) */
+  --spacing: 4px;
+  --spacing-s4: var(--space-4);
+  --spacing-s8: var(--space-8);
+  --spacing-s16: var(--space-16);
+  --spacing-s24: var(--space-24);
+  --spacing-s32: var(--space-32);
+  --spacing-s48: var(--space-48);
+  --spacing-s64: var(--space-64);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-btn: var(--radius-btn);
+  --radius-pill: var(--radius-pill);
+
+  /* Shadows */
+  --shadow-hover: var(--shadow-hover);
+
+  /* Motion */
+  --ease-ui: var(--ease-out);
+  --ease-enter: var(--ease-enter);
+  --duration-fast: var(--duration-fast);
+  --duration-slow: var(--duration-slow);
+}
+
+/* ==========================================================================
+   Global Base Styles & Taste-Skill Polish
+   ========================================================================== */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    font-weight: 400;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    letter-spacing: var(--display-tracking);
+    text-wrap: balance;
+    overflow-wrap: break-word;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: var(--text-h1);
+    line-height: 1.04;
+    letter-spacing: var(--display-tracking-xl);
+  }
+
+  h2 {
+    font-size: var(--text-h2);
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: var(--text-h3);
+    line-height: 1.2;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-action);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-accent) 24%, transparent);
+  }
+}
+
+/* Consistent left/right content alignment & taste-skill component styles */
+@layer components {
+  .wrap {
+    width: min(100% - 2 * var(--gutter), var(--container-max));
+    margin-inline: auto;
+  }
+
+  /* Taste-skill tactile button, input, chip, and card motion rules */
+  .rb-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    height: var(--btn-h);
+    padding-inline: var(--space-24);
+    border-radius: var(--radius-btn);
+    border: 1px solid transparent;
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color var(--duration-hover-out) var(--ease-out),
+      color var(--duration-hover-out) var(--ease-out),
+      border-color var(--duration-hover-out) var(--ease-out),
+      transform var(--duration-press) var(--ease-out);
+  }
+
+  .rb-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+
+  .rb-btn--primary {
+    background-color: var(--color-action);
+    color: var(--color-action-ink);
+  }
+
+  .rb-btn--primary:hover:not(:disabled) {
+    background-color: color-mix(in oklab, var(--color-action) 86%, var(--color-ink));
+  }
+
+  .rb-btn--secondary {
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    border-color: var(--color-line-strong);
+  }
+
+  .rb-btn--secondary:hover:not(:disabled) {
+    background-color: color-mix(in oklab, var(--color-card) 94%, var(--color-ink));
+    border-color: color-mix(in oklab, var(--color-ink) 36%, transparent);
+  }
+
+  .rb-btn--ghost {
+    background-color: transparent;
+    color: var(--color-ink);
+    border-color: transparent;
+  }
+
+  .rb-btn--ghost:hover:not(:disabled) {
+    background-color: var(--color-surface);
+    border-color: var(--color-line);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .rb-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      transition-duration:
+        var(--duration-hover-in),
+        var(--duration-hover-in),
+        var(--duration-hover-in),
+        var(--duration-press);
+    }
+  }
+
+  .rb-btn:active:not(:disabled) {
+    transform: translateY(1px) scale(0.985);
+  }
+
+  .rb-input {
+    width: 100%;
+    height: var(--btn-h);
+    padding-inline: var(--space-16);
+    border: 1px solid var(--color-line-strong);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: 1.4;
+    transition:
+      border-color var(--duration-hover-out) var(--ease-out),
+      box-shadow var(--duration-hover-out) var(--ease-out),
+      background-color var(--duration-hover-out) var(--ease-out);
+  }
+
+  .rb-input::placeholder {
+    color: var(--color-muted);
+  }
+
+  .rb-input:hover:not(:disabled) {
+    border-color: color-mix(in oklab, var(--color-ink) 44%, transparent);
+  }
+
+  .rb-input:focus {
+    outline: none;
+    border-color: var(--color-action);
+    box-shadow: var(--shadow-focus);
+    transition-duration: 0ms;
+  }
+
+  .rb-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+    height: 36px;
+    padding-inline: var(--space-16);
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--color-line-strong);
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-small);
+    font-weight: 500;
+    cursor: pointer;
+    transition:
+      background-color var(--duration-hover-out) var(--ease-out),
+      border-color var(--duration-hover-out) var(--ease-out),
+      color var(--duration-hover-out) var(--ease-out),
+      transform var(--duration-press) var(--ease-out);
+  }
+
+  .rb-chip:hover:not(:disabled) {
+    background-color: var(--color-surface);
+    border-color: color-mix(in oklab, var(--color-ink) 36%, transparent);
+  }
+
+  .rb-chip[data-selected="true"] {
+    background-color: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-bg);
+  }
+
+  .rb-chip:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+
+  .rb-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-lg);
+    padding: var(--space-24);
+    box-shadow: var(--shadow-none);
+    transition:
+      transform var(--duration-fast) var(--ease-out),
+      border-color var(--duration-hover-out) var(--ease-out),
+      box-shadow var(--duration-fast) var(--ease-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .rb-card--interactive:hover {
+      transform: translateY(-2px);
+      border-color: var(--color-line-strong);
+      box-shadow: var(--shadow-hover);
+    }
+  }
+
+  /* Entrance mascot one-time spatula wave */
+  @keyframes mascotWave {
+    0% { transform: rotate(0deg); }
+    22% { transform: rotate(-16deg); }
+    45% { transform: rotate(10deg); }
+    68% { transform: rotate(-12deg); }
+    100% { transform: rotate(0deg); }
+  }
+
+  .mascot-wave-arm {
+    animation: mascotWave 1.15s var(--ease-out) 1 both;
+  }
+
+  /* Dark-hero scrims keep foreground white text >= 7:1 over bright frames */
+  .hero-video-scrim {
+    background:
+      linear-gradient(
+        90deg,
+        color-mix(in oklab, var(--color-ink) 86%, transparent) 0%,
+        color-mix(in oklab, var(--color-ink) 64%, transparent) 44%,
+        color-mix(in oklab, var(--color-ink) 20%, transparent) 100%
+      ),
+      linear-gradient(
+        180deg,
+        color-mix(in oklab, var(--color-ink) 45%, transparent) 0%,
+        transparent 28%,
+        transparent 75%,
+        color-mix(in oklab, var(--color-ink) 55%, transparent) 100%
+      );
+  }
+}
+
+/* ==========================================================================
+   Global Reduced Motion Support (FR-14 & taste-skill motion.md)
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .rb-btn:hover:not(:disabled),
+  .rb-btn:active:not(:disabled),
+  .rb-chip:active:not(:disabled),
+  .rb-card--interactive:hover {
+    transform: none !important;
+  }
+}

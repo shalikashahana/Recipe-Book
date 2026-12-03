@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Recipe Book Design Tokens
+   Informed by design-taste-frontend skill + docs/REQUIREMENTS.md
+   ========================================================================== */
+
+:root {
+  /* 1. Palette — Warm Culinary Neutral Base (~90% of interface) */
+  --color-bg: #FAF7F2;           /* Cream-white main canvas */
+  --color-surface: #F2ECE2;      /* Warm paper elevated surface */
+  --color-card: #FFFFFF;         /* Crisp card surface on cream canvas */
+  --color-ink: #261F1A;          /* Dark warm espresso ink (>= 7:1 contrast) */
+  --color-muted: #685C53;        /* Warm muted metadata ink (>= 4.5:1 contrast) */
+  --color-line: color-mix(in oklab, var(--color-ink) 12%, transparent);
+  --color-line-strong: color-mix(in oklab, var(--color-ink) 22%, transparent);
+
+  /* Brand & Semantic Accents (Zero violet/purple) */
+  --color-accent: #D94E28;       /* Warm saffron-tomato main accent */
+  --color-accent-ink: #FFFFFF;
+  --color-action: var(--color-accent);
+  --color-action-ink: var(--color-accent-ink);
+
+  --color-green: #2E7D4F;        /* Fresh herb green (healthy versions & online status) */
+  --color-green-soft: #E9F4ED;
+  --color-green-ink: #FFFFFF;
+
+  --color-yellow: #E8A825;       /* Soft saffron-turmeric yellow */
+  --color-yellow-soft: #FDF5DF;
+  --color-yellow-ink: #261F1A;
+
+  --color-error: #B42318;        /* Warm chili red for offline/error states */
+  --color-error-soft: #FEECEB;
+  --color-mascot-skin: #F5C9A6;  /* Warm mascot illustration skin tone */
+
+  /* Hero Dish Accents (one per signature dish) */
+  --color-dish-biryani: #D97706;         /* Saffron gold */
+  --color-dish-pizza: #C83E2B;           /* San Marzano tomato */
+  --color-dish-burger: #B45309;          /* Toasted brioche amber */
+  --color-dish-butter-chicken: #E05D2A;  /* Spiced makhani orange */
+  --color-dish-chicken-65: #B91C1C;      /* Kashmiri chili crimson */
+  --color-dish-ramen: #2F6B48;           /* Nori & scallion green */
+
+  /* 2. Typography — Bricolage Grotesque (Display) + Figtree (Body/UI) */
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-body: 'Figtree', sans-serif;
+  --display-weight: 500;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+
+  --text-label: 0.8125rem;  /* 13px */
+  --text-small: 0.875rem;   /* 14px */
+  --text-body: 1rem;        /* 16px */
+  --text-lead: 1.125rem;    /* 18px */
+  --text-card: 1.125rem;    /* 18px */
+  --text-h3: clamp(1.375rem, 0.8vw + 1.15rem, 1.75rem);
+  --text-h2: clamp(1.875rem, 1.72vw + 1.45rem, 3rem);
+  --text-h1: clamp(2.375rem, 3.24vw + 1.58rem, 4.5rem);
+
+  /* 3. Spacing Scale (4, 8, 16, 24, 32, 48, 64) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Layout Rhythm & Controls */
+  --container-max: 1280px;
+  --gutter: 80px;
+  --btn-h: 44px;
+
+  /* 4. Border Radius (soft scale) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-btn: 8px;
+  --radius-pill: 999px;
+
+  /* 5. Elevation & Focus (hairline at rest, whisper shadow only on hover) */
+  --shadow-none: none;
+  --shadow-hover: 0 14px 32px -18px rgba(38, 31, 26, 0.22), 0 1px 2px rgba(38, 31, 26, 0.06);
+  --shadow-focus: 0 0 0 1px var(--color-action), 0 0 0 4px color-mix(in oklab, var(--color-action) 20%, transparent);
+
+  /* 6. Motion Timing & Curves */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 300ms;
+  --duration-slow: 600ms;
+  --duration-hover-in: 150ms;
+  --duration-hover-out: 120ms;
+  --duration-press: 90ms;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --gutter: 48px;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --gutter: 24px;
+  }
+}

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables & Firebase service accounts (keep .env.example committed, ignore real secrets)
+.env
+.env.*
+!.env.example
+firebase-service-account.json
+**/firebase-service-account*.json
+*firebase-adminsdk*.json
+**/*firebase-adminsdk*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Raw frame sequence JPGs (converted WebP sequences stay committed)
+frontend/public/frames-source/
+
+# Build outputs
+dist/
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Design skill temporary artifacts
+.taste-skill/

@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import React, { useCallback, useEffect, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { fetchRecipeBySlug } from '../lib/recipesApi';
 import {
   formatDietLabel,
@@ -12,18 +12,32 @@ import {
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
 import { ChefMascot } from '../components/ChefMascot';
+import { BookScene } from '../components/book/BookScene';
 import { VersionToggle } from '../components/recipe/VersionToggle';
 import { IngredientsPanel } from '../components/recipe/IngredientsPanel';
 import { NutritionSummary } from '../components/recipe/NutritionSummary';
 import { Button } from '../components/ui/Button';
 import { Card } from '../components/ui/Card';
 
+const SIMPLE_VIEW_STORAGE_KEY = 'rb_simple_view';
+
+function supportsCss3D() {
+  if (typeof window === 'undefined' || typeof CSS === 'undefined') return true;
+  try {
+    return CSS.supports('transform-style', 'preserve-3d');
+  } catch {
+    return false;
+  }
+}
+
 /**
- * Flat Recipe Detail page ("/recipes/:slug") for Step 3.
- * Interactive 3D book flipping replaces the flat layout in Step 4.
+ * Recipe Detail page ("/recipes/:slug").
+ * Renders the interactive CSS 3D Recipe Book by default, with a persistent
+ * "Simple view" fallback and automatic CSS 3D feature detection.
  */
 export function RecipeDetail() {
   const { slug } = useParams();
+  const [searchParams, setSearchParams] = useSearchParams();
 
   const [recipe, setRecipe] = useState(null);
   const [activeVersion, setActiveVersion] = useState('normal');
@@ -32,6 +46,59 @@ export function RecipeDetail() {
   const [notFound, setNotFound] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
   const [reloadNonce, setReloadNonce] = useState(0);
+
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
+    typeof window !== 'undefined'
+      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      : false
+  );
+
+  const [isSimpleView, setIsSimpleView] = useState(() => {
+    if (!supportsCss3D()) return true;
+    try {
+      return window.sessionStorage.getItem(SIMPLE_VIEW_STORAGE_KEY) === 'true';
+    } catch {
+      return false;
+    }
+  });
+
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setPrefersReducedMotion(mq.matches);
+    const onChange = (e) => setPrefersReducedMotion(e.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
+
+  const toggleSimpleView = useCallback((nextSimple) => {
+    setIsSimpleView(nextSimple);
+    try {
+      window.sessionStorage.setItem(
+        SIMPLE_VIEW_STORAGE_KEY,
+        nextSimple ? 'true' : 'false'
+      );
+    } catch {
+      // Ignore storage errors
+    }
+  }, []);
+
+  const initialPage = Number.parseInt(searchParams.get('p') || '1', 10) || 1;
+
+  const handleBookPageChange = useCallback(
+    (nextPage) => {
+      const currentP = searchParams.get('p');
+      const nextP = String(nextPage);
+      if (currentP === nextP) return;
+      const next = new URLSearchParams(searchParams);
+      if (nextPage <= 1) {
+        next.delete('p');
+      } else {
+        next.set('p', nextP);
+      }
+      setSearchParams(next, { replace: true });
+    },
+    [searchParams, setSearchParams]
+  );
 
   useEffect(() => {
     if (!slug) return undefined;
@@ -146,8 +213,53 @@ export function RecipeDetail() {
                 Try again
               </Button>
             </Card>
+          ) : recipe && !isSimpleView ? (
+            <>
+              {/* 3D Recipe Book View */}
+              <div className="flex flex-col gap-5">
+                {healthyVersion && (
+                  <div className="flex justify-center">
+                    <VersionToggle
+                      activeVersion={activeVersion}
+                      hasNormalVersion={Boolean(normalVersion)}
+                      hasHealthyVersion={Boolean(healthyVersion)}
+                      notes=""
+                      onChange={setActiveVersion}
+                    />
+                  </div>
+                )}
+
+                <BookScene
+                  recipe={recipe}
+                  versionData={currentVersionData}
+                  normalVersion={normalVersion}
+                  healthyVersion={healthyVersion}
+                  activeVersion={activeVersion}
+                  servings={servings}
+                  onServingsChange={setServings}
+                  initialPage={initialPage}
+                  onPageChange={handleBookPageChange}
+                  onSwitchToSimpleView={() => toggleSimpleView(true)}
+                  prefersReducedMotion={prefersReducedMotion}
+                />
+              </div>
+            </>
           ) : recipe ? (
             <>
+              {/* Flat Simple View */}
+              <div className="flex justify-end">
+                {supportsCss3D() && (
+                  <Button
+                    type="button"
+                    variant="secondary"
+                    onClick={() => toggleSimpleView(false)}
+                    className="h-10 px-4 text-[14px]"
+                  >
+                    Open 3D book view
+                  </Button>
+                )}
+              </div>
+
               {/* Hero summary row */}
               <section className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
                 {/* Visual cover */}
@@ -248,13 +360,15 @@ export function RecipeDetail() {
                     </div>
                   </div>
 
-                  <VersionToggle
-                    activeVersion={activeVersion}
-                    hasNormalVersion={Boolean(normalVersion)}
-                    hasHealthyVersion={Boolean(healthyVersion)}
-                    notes={currentVersionData?.notes || ''}
-                    onChange={setActiveVersion}
-                  />
+                  {healthyVersion && (
+                    <VersionToggle
+                      activeVersion={activeVersion}
+                      hasNormalVersion={Boolean(normalVersion)}
+                      hasHealthyVersion={Boolean(healthyVersion)}
+                      notes={currentVersionData?.notes || ''}
+                      onChange={setActiveVersion}
+                    />
+                  )}
 
                   {Array.isArray(recipe.tags) && recipe.tags.length > 0 && (
                     <div className="flex flex-wrap gap-2">

@@ -155,3 +155,9 @@ class SearchResponse(BaseModel):
     page: int
     page_size: int
     total_pages: int
+
+
+class AdminSetVideoRequest(BaseModel):
+    """Request payload for admin primary video override."""
+
+    video: str = Field(..., min_length=11, max_length=250)

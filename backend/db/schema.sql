@@ -136,6 +136,8 @@ CREATE INDEX IF NOT EXISTS idx_ingredients_version_id ON public.ingredients (ver
 CREATE INDEX IF NOT EXISTS idx_steps_version_id ON public.steps (version_id);
 CREATE INDEX IF NOT EXISTS idx_recipe_tags_tag_id ON public.recipe_tags (tag_id);
 CREATE INDEX IF NOT EXISTS idx_recipe_videos_recipe_id ON public.recipe_videos (recipe_id);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_recipe_videos_recipe_youtube_unique
+    ON public.recipe_videos (recipe_id, youtube_id);
 
 -- ----------------------------------------------------------------------------
 -- Row Level Security (Enabled Everywhere — Zero Public Policies)

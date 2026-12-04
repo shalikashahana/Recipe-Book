@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
 import math
 from collections import Counter
 from typing import Any, Literal
@@ -10,6 +11,7 @@ from fastapi import APIRouter, Depends, HTTPException, Path, Query, Response, st
 from supabase import Client
 
 from app.models.recipes import (
+    AdminSetVideoRequest,
     CategoriesResponse,
     CategoryCountItem,
     IngredientOut,
@@ -20,7 +22,9 @@ from app.models.recipes import (
     RecipeVideoOut,
     StepOut,
 )
+from app.services.auth import require_admin
 from app.services.supabase_client import raise_database_error, require_supabase
+from app.services.youtube import extract_youtube_id, verify_youtube_video
 
 router = APIRouter(tags=["recipes"])
 
@@ -84,6 +88,119 @@ def serialize_recipe_list_item(row: dict[str, Any]) -> RecipeListItem:
         has_healthy_version=has_healthy,
         tags=_extract_tags(row),
         created_at=row["created_at"],
+    )
+
+
+@router.get("/recipes/{recipe_id}/videos", response_model=list[RecipeVideoOut])
+async def get_recipe_videos(
+    response: Response,
+    recipe_id: str = Path(..., min_length=1, max_length=64),
+    client: Client = Depends(require_supabase),
+) -> list[RecipeVideoOut]:
+    """Return cached YouTube tutorial videos for a published recipe (primary first)."""
+    set_public_cache_headers(response)
+
+    try:
+        recipe_check = (
+            client.table("recipes")
+            .select("id")
+            .eq("id", recipe_id)
+            .eq("status", "published")
+            .maybe_single()
+            .execute()
+        )
+        if not recipe_check or not recipe_check.data:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Recipe not found.",
+            )
+
+        videos_resp = (
+            client.table("recipe_videos")
+            .select("id,youtube_id,title,channel,language,is_primary,fetched_at")
+            .eq("recipe_id", recipe_id)
+            .order("is_primary", desc=True)
+            .execute()
+        )
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise_database_error(exc)
+
+    return [
+        RecipeVideoOut(
+            id=str(vid["id"]),
+            youtube_id=str(vid["youtube_id"]),
+            title=str(vid["title"]),
+            channel=str(vid["channel"]),
+            language=str(vid.get("language") or "en"),
+            is_primary=bool(vid.get("is_primary", False)),
+            fetched_at=vid["fetched_at"],
+        )
+        for vid in (videos_resp.data or [])
+    ]
+
+
+@router.put("/admin/recipes/{recipe_id}/video", response_model=RecipeVideoOut)
+async def admin_set_primary_video(
+    payload: AdminSetVideoRequest,
+    recipe_id: str = Path(..., min_length=1, max_length=64),
+    _admin: dict[str, str] = Depends(require_admin),
+    client: Client = Depends(require_supabase),
+) -> RecipeVideoOut:
+    """Admin-only endpoint to verify and set a recipe's primary YouTube tutorial."""
+    youtube_id = extract_youtube_id(payload.video)
+    meta = await verify_youtube_video(youtube_id)
+
+    try:
+        recipe_check = (
+            client.table("recipes")
+            .select("id")
+            .eq("id", recipe_id)
+            .maybe_single()
+            .execute()
+        )
+        if not recipe_check or not recipe_check.data:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Recipe not found.",
+            )
+
+        client.table("recipe_videos").update({"is_primary": False}).eq(
+            "recipe_id", recipe_id
+        ).execute()
+
+        now_iso = datetime.now(timezone.utc).isoformat()
+        upsert_resp = (
+            client.table("recipe_videos")
+            .upsert(
+                {
+                    "recipe_id": recipe_id,
+                    "youtube_id": meta["youtube_id"],
+                    "title": meta["title"],
+                    "channel": meta["channel"],
+                    "language": meta["language"],
+                    "is_primary": True,
+                    "fetched_at": now_iso,
+                },
+                on_conflict="recipe_id,youtube_id",
+            )
+            .execute()
+        )
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise_database_error(exc)
+
+    row = (upsert_resp.data or [{}])[0]
+    return RecipeVideoOut(
+        id=str(row.get("id", "")),
+        youtube_id=meta["youtube_id"],
+        title=meta["title"],
+        channel=meta["channel"],
+        language=meta["language"],
+        is_primary=True,
+        fetched_at=row.get("fetched_at") or now_iso,
     )
 
 
@@ -344,4 +461,117 @@ async def get_recipe_detail(
             for vid in videos
         ],
         created_at=row["created_at"],
+    )
+
+
+@router.get("/recipes/{recipe_id}/videos", response_model=list[RecipeVideoOut])
+async def get_recipe_videos(
+    response: Response,
+    recipe_id: str = Path(..., min_length=1, max_length=64),
+    client: Client = Depends(require_supabase),
+) -> list[RecipeVideoOut]:
+    """Return cached YouTube tutorial videos for a published recipe (primary first)."""
+    set_public_cache_headers(response)
+
+    try:
+        recipe_check = (
+            client.table("recipes")
+            .select("id")
+            .eq("id", recipe_id)
+            .eq("status", "published")
+            .maybe_single()
+            .execute()
+        )
+        if not recipe_check or not recipe_check.data:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Recipe not found.",
+            )
+
+        videos_resp = (
+            client.table("recipe_videos")
+            .select("id,youtube_id,title,channel,language,is_primary,fetched_at")
+            .eq("recipe_id", recipe_id)
+            .order("is_primary", desc=True)
+            .execute()
+        )
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise_database_error(exc)
+
+    return [
+        RecipeVideoOut(
+            id=str(vid["id"]),
+            youtube_id=str(vid["youtube_id"]),
+            title=str(vid["title"]),
+            channel=str(vid["channel"]),
+            language=str(vid.get("language") or "en"),
+            is_primary=bool(vid.get("is_primary", False)),
+            fetched_at=vid["fetched_at"],
+        )
+        for vid in (videos_resp.data or [])
+    ]
+
+
+@router.put("/admin/recipes/{recipe_id}/video", response_model=RecipeVideoOut)
+async def admin_set_primary_video(
+    payload: AdminSetVideoRequest,
+    recipe_id: str = Path(..., min_length=1, max_length=64),
+    _admin: dict[str, str] = Depends(require_admin),
+    client: Client = Depends(require_supabase),
+) -> RecipeVideoOut:
+    """Admin-only endpoint to verify and set a recipe's primary YouTube tutorial."""
+    youtube_id = extract_youtube_id(payload.video)
+    meta = await verify_youtube_video(youtube_id)
+
+    try:
+        recipe_check = (
+            client.table("recipes")
+            .select("id")
+            .eq("id", recipe_id)
+            .maybe_single()
+            .execute()
+        )
+        if not recipe_check or not recipe_check.data:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Recipe not found.",
+            )
+
+        client.table("recipe_videos").update({"is_primary": False}).eq(
+            "recipe_id", recipe_id
+        ).execute()
+
+        now_iso = datetime.now(timezone.utc).isoformat()
+        upsert_resp = (
+            client.table("recipe_videos")
+            .upsert(
+                {
+                    "recipe_id": recipe_id,
+                    "youtube_id": meta["youtube_id"],
+                    "title": meta["title"],
+                    "channel": meta["channel"],
+                    "language": meta["language"],
+                    "is_primary": True,
+                    "fetched_at": now_iso,
+                },
+                on_conflict="recipe_id,youtube_id",
+            )
+            .execute()
+        )
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise_database_error(exc)
+
+    row = (upsert_resp.data or [{}])[0]
+    return RecipeVideoOut(
+        id=str(row.get("id", "")),
+        youtube_id=meta["youtube_id"],
+        title=meta["title"],
+        channel=meta["channel"],
+        language=meta["language"],
+        is_primary=True,
+        fetched_at=row.get("fetched_at") or now_iso,
     )

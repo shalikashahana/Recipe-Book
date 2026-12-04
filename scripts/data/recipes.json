@@ -1,0 +1,1605 @@
+[
+  {
+    "slug": "chicken-biryani",
+    "title": "Chicken Biryani",
+    "description": "Layered fragrant basmati rice steamed gently over spiced yogurt-marinated chicken, caramelized onions, and saffron milk.",
+    "cuisine": "Indian",
+    "category": "Biryani and Rice",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 30,
+    "cook_minutes": 45,
+    "servings": 4,
+    "image_url": "/dishes/biryani.webp",
+    "accent_color": "--color-dish-biryani",
+    "emoji": "🍚",
+    "status": "published",
+    "tags": ["biryani", "festive", "saffron", "rice", "classic"],
+    "versions": {
+      "normal": {
+        "notes": "Traditional rich celebration style layered with golden fried onions, ghee, and saffron milk.",
+        "calories": 640,
+        "protein_g": 34.0,
+        "carbs_g": 68.0,
+        "fat_g": 24.0,
+        "fiber_g": 3.5,
+        "ingredients": [
+          { "name": "Bone-in chicken pieces", "quantity": 750, "unit": "g", "emoji": "🍗" },
+          { "name": "Aged basmati rice", "quantity": 400, "unit": "g", "emoji": "🍚" },
+          { "name": "Thick plain yogurt", "quantity": 180, "unit": "g", "emoji": "🥣" },
+          { "name": "Thinly sliced onions", "quantity": 3, "unit": "large", "emoji": "🧅" },
+          { "name": "Pure desi ghee", "quantity": 4, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Ginger garlic paste", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Biryani masala", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Fresh mint leaves", "quantity": 0.5, "unit": "cup", "emoji": "🌿" },
+          { "name": "Warm milk with saffron strands", "quantity": 60, "unit": "ml", "emoji": "🥛" },
+          { "name": "Lemon juice", "quantity": 1, "unit": "tbsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Soak fragrant basmati rice", "instruction": "Rinse basmati rice gently until water runs mostly clear, then soak in cool water so the grains cook long and fluffy.", "timer_seconds": 1200 },
+          { "title": "Fry crisp onion birista", "instruction": "Melt half the ghee in a wide heavy pot over medium heat and fry sliced onions slowly until deep golden brown. Lift out most for layering.", "timer_seconds": 600 },
+          { "title": "Marinate spiced chicken", "instruction": "Coat chicken with yogurt, ginger garlic paste, biryani masala, lemon juice, salt, half the mint, and half the fried onions. Let flavors settle.", "timer_seconds": 1200 },
+          { "title": "Parboil salted rice", "instruction": "Boil salted water with whole cardamom and bay leaf, then cook drained rice until roughly 70 percent tender with a firm bite.", "timer_seconds": 360 },
+          { "title": "Layer chicken and saffron rice", "instruction": "Spread marinated chicken on the pot base, cover with drained parboiled rice, remaining mint, fried onions, remaining ghee, and saffron milk.", "timer_seconds": null },
+          { "title": "Steam under dum seal", "instruction": "Cover with a tight lid over low gentle heat until steam infuses every grain and chicken stays juicy.", "timer_seconds": 1500 },
+          { "title": "Rest before fluffing", "instruction": "Keep covered off the stove for five minutes so steam settles, then lift delicately from the side with a flat spatula.", "timer_seconds": 300 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Ghee cut from 4 tbsp to 1 tsp, onions baked instead of deep-fried, and low-fat hung yogurt paired with lean chicken breast.",
+        "calories": 455,
+        "protein_g": 40.0,
+        "carbs_g": 56.0,
+        "fat_g": 7.5,
+        "fiber_g": 4.5,
+        "ingredients": [
+          { "name": "Skinless chicken breast cubes", "quantity": 700, "unit": "g", "emoji": "🍗" },
+          { "name": "Aged basmati rice", "quantity": 320, "unit": "g", "emoji": "🍚" },
+          { "name": "Low-fat plain yogurt", "quantity": 180, "unit": "g", "emoji": "🥣" },
+          { "name": "Thinly sliced onions", "quantity": 3, "unit": "large", "emoji": "🧅" },
+          { "name": "Cold-pressed ghee or olive oil", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Ginger garlic paste", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Biryani masala", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Fresh mint and cilantro", "quantity": 0.75, "unit": "cup", "emoji": "🌿" },
+          { "name": "Warm skim milk with saffron", "quantity": 60, "unit": "ml", "emoji": "🥛" },
+          { "name": "Lemon juice", "quantity": 1, "unit": "tbsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Soak rice for tender length", "instruction": "Wash basmati rice twice and soak in cool water to stretch each grain without needing excess fat for separation.", "timer_seconds": 1200 },
+          { "title": "Roast onions crisp with misted oil", "instruction": "Spread sliced onions on parchment, mist lightly with oil, and bake or air-fry at 190°C until browned and crisp.", "timer_seconds": 720 },
+          { "title": "Marinate lean chicken", "instruction": "Toss chicken breast pieces with low-fat yogurt, ginger garlic paste, spices, lemon juice, and chopped herbs.", "timer_seconds": 900 },
+          { "title": "Parboil aromatic rice", "instruction": "Simmer soaked rice in salted water infused with cardamom and cloves until 70 percent cooked, then drain thoroughly.", "timer_seconds": 360 },
+          { "title": "Assemble light dum pot", "instruction": "Sear marinated chicken in the single teaspoon of ghee for 3 minutes, layer rice, roasted onions, mint, and saffron milk over top.", "timer_seconds": null },
+          { "title": "Steam on gentle heat", "instruction": "Seal tightly and steam over very low heat until chicken is tender through and rice turns fragrant.", "timer_seconds": 1080 },
+          { "title": "Fluff and serve warm", "instruction": "Let rest 5 minutes sealed, fluff vertically from the edge, and serve alongside chilled cucumber raita.", "timer_seconds": 300 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "zinger-chicken-burger",
+    "title": "Zinger-style Chicken Burger",
+    "description": "Juicy spiced buttermilk chicken fillet with craggy golden crunch stacked on toasted sesame brioche with cheddar and crisp lettuce.",
+    "cuisine": "American",
+    "category": "Fast Food",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 25,
+    "cook_minutes": 20,
+    "servings": 2,
+    "image_url": "/dishes/burger.webp",
+    "accent_color": "--color-dish-burger",
+    "emoji": "🍔",
+    "status": "published",
+    "tags": ["burger", "crispy", "fast food", "weekend"],
+    "versions": {
+      "normal": {
+        "notes": "Classic crunchy deep-fried buttermilk dredge with melted cheddar and smoky burger mayo.",
+        "calories": 720,
+        "protein_g": 38.0,
+        "carbs_g": 54.0,
+        "fat_g": 39.0,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Boneless chicken thighs", "quantity": 340, "unit": "g", "emoji": "🍗" },
+          { "name": "Buttermilk", "quantity": 180, "unit": "ml", "emoji": "🥛" },
+          { "name": "All-purpose flour", "quantity": 160, "unit": "g", "emoji": "🌾" },
+          { "name": "Cornstarch", "quantity": 40, "unit": "g", "emoji": "🥣" },
+          { "name": "Smoked paprika and garlic powder", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Sesame brioche burger buns", "quantity": 2, "unit": "buns", "emoji": "🍔" },
+          { "name": "Cheddar cheese slices", "quantity": 2, "unit": "slices", "emoji": "🧀" },
+          { "name": "Crisp iceberg lettuce", "quantity": 4, "unit": "leaves", "emoji": "🥬" },
+          { "name": "Ripe tomato slices", "quantity": 4, "unit": "slices", "emoji": "🍅" },
+          { "name": "Spicy garlic mayo", "quantity": 3, "unit": "tbsp", "emoji": "🥫" }
+        ],
+        "steps": [
+          { "title": "Marinate thighs in spiced buttermilk", "instruction": "Whisk buttermilk with paprika, garlic powder, salt, and pepper. Submerge chicken thighs to tenderize cleanly.", "timer_seconds": 1200 },
+          { "title": "Build flaky flour dredge", "instruction": "Mix flour, cornstarch, seasoning, and a splash of buttermilk marinade into the bowl so small crisp crumbs form.", "timer_seconds": null },
+          { "title": "Press bumpy crust onto chicken", "instruction": "Lift chicken from buttermilk, press firmly into seasoned flour mixture, and shake off loose powder.", "timer_seconds": null },
+          { "title": "Fry until deep golden crisp", "instruction": "Cook coated fillets in hot neutral oil at 175°C until crisp and internal temp reaches 74°C, topping with cheese the last 30 seconds.", "timer_seconds": 360 },
+          { "title": "Toast buttered sesame buns", "instruction": "Toast split brioche buns cut-side down in a warm pan until lightly golden so sauce does not soak them.", "timer_seconds": 90 },
+          { "title": "Assemble layered burger", "instruction": "Swipe spicy mayo over both bun halves, layer lettuce, tomato, cheesy crisp fillet, and cap cleanly.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Deep-frying replaced by air-fried crushed-cornflake chicken breast crust, heavy mayo swapped for whipped Greek yogurt sauce, and light cheese.",
+        "calories": 460,
+        "protein_g": 45.0,
+        "carbs_g": 46.0,
+        "fat_g": 10.0,
+        "fiber_g": 5.5,
+        "ingredients": [
+          { "name": "Lean chicken breast fillets", "quantity": 320, "unit": "g", "emoji": "🍗" },
+          { "name": "Low-fat buttermilk", "quantity": 150, "unit": "ml", "emoji": "🥛" },
+          { "name": "Crushed unsweetened cornflakes", "quantity": 90, "unit": "g", "emoji": "🥣" },
+          { "name": "Olive oil cooking spray", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Smoked paprika and cayenne", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Whole-wheat burger buns", "quantity": 2, "unit": "buns", "emoji": "🍞" },
+          { "name": "Reduced-fat cheddar slices", "quantity": 2, "unit": "slices", "emoji": "🧀" },
+          { "name": "Crisp lettuce leaves", "quantity": 4, "unit": "leaves", "emoji": "🥬" },
+          { "name": "Tomato slices", "quantity": 4, "unit": "slices", "emoji": "🍅" },
+          { "name": "Spiced Greek yogurt sriracha sauce", "quantity": 3, "unit": "tbsp", "emoji": "🥫" }
+        ],
+        "steps": [
+          { "title": "Marinate lean fillets", "instruction": "Soak pounded even chicken breast cutlets in spiced low-fat buttermilk for juicy texture.", "timer_seconds": 900 },
+          { "title": "Press crushed cornflake coating", "instruction": "Coat each cutlet evenly in seasoned crushed cornflakes and mist lightly with olive oil.", "timer_seconds": null },
+          { "title": "Air-fry or bake crisp", "instruction": "Air-fry at 195°C, flipping once halfway, until golden outside and cooked through, melting cheese in the final minute.", "timer_seconds": 840 },
+          { "title": "Warm whole-wheat buns", "instruction": "Dry-toast whole-wheat bun halves gently on a warm skillet for texture.", "timer_seconds": 90 },
+          { "title": "Spread yogurt sauce and stack", "instruction": "Coat buns with yogurt sriracha sauce, pile crisp greens, juicy tomato, and hot crunch fillet.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "butter-chicken",
+    "title": "Butter Chicken",
+    "description": "Char-kissed spiced chicken tikka nestled inside a silky tomato, toasted fenugreek, and butter-enriched makhani gravy.",
+    "cuisine": "North Indian",
+    "category": "Curries",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 25,
+    "cook_minutes": 35,
+    "servings": 4,
+    "image_url": "/dishes/butter-chicken.webp",
+    "accent_color": "--color-dish-butter-chicken",
+    "emoji": "🍛",
+    "status": "published",
+    "tags": ["curry", "north indian", "creamy", "tikka"],
+    "versions": {
+      "normal": {
+        "notes": "Classic restaurant velvet texture finished with unsalted butter, heavy cream, and toasted kasuri methi.",
+        "calories": 580,
+        "protein_g": 36.0,
+        "carbs_g": 18.0,
+        "fat_g": 41.0,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Boneless chicken thighs", "quantity": 700, "unit": "g", "emoji": "🍗" },
+          { "name": "Ripe red tomatoes", "quantity": 600, "unit": "g", "emoji": "🍅" },
+          { "name": "Unsalted butter", "quantity": 60, "unit": "g", "emoji": "🧈" },
+          { "name": "Heavy cream", "quantity": 120, "unit": "ml", "emoji": "🥛" },
+          { "name": "Thick yogurt", "quantity": 100, "unit": "g", "emoji": "🥣" },
+          { "name": "Raw cashews soaked", "quantity": 30, "unit": "g", "emoji": "🥜" },
+          { "name": "Kashmiri red chili powder", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Ginger garlic paste", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Dried fenugreek leaves", "quantity": 1, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Marinate tikka chicken", "instruction": "Coat chicken chunks with yogurt, half the ginger garlic paste, Kashmiri chili, lemon, and salt. Chill cleanly.", "timer_seconds": 1200 },
+          { "title": "Simmer tomato cashew base", "instruction": "Stew chopped tomatoes with cashews, cardamom pods, and butter until completely collapsed and glossy.", "timer_seconds": 720 },
+          { "title": "Blend silky makhani puree", "instruction": "Cool slightly, puree until satin smooth, and strain through a fine mesh sieve back into the pan.", "timer_seconds": null },
+          { "title": "Char-sear chicken pieces", "instruction": "Cook marinated chicken on a smoking hot cast-iron pan or broiler until lightly charred on corners.", "timer_seconds": 480 },
+          { "title": "Simmer chicken in velvet sauce", "instruction": "Slide charred chicken and pan juices into the warm tomato base and simmer gently so flavors marry.", "timer_seconds": 480 },
+          { "title": "Finish with cream and fenugreek", "instruction": "Swirl in cream, remaining butter, and crushed toasted fenugreek leaves before serving hot with naan.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Heavy cream removed and butter cut by 75%; creaminess comes from blended red lentils/cashews and Greek yogurt stirred off-heat.",
+        "calories": 355,
+        "protein_g": 41.0,
+        "carbs_g": 19.0,
+        "fat_g": 12.0,
+        "fiber_g": 4.2,
+        "ingredients": [
+          { "name": "Lean chicken breast chunks", "quantity": 700, "unit": "g", "emoji": "🍗" },
+          { "name": "Ripe red tomatoes", "quantity": 650, "unit": "g", "emoji": "🍅" },
+          { "name": "Butter or ghee", "quantity": 15, "unit": "g", "emoji": "🧈" },
+          { "name": "Plain low-fat yogurt blended", "quantity": 100, "unit": "g", "emoji": "🥣" },
+          { "name": "Cashews for thickness", "quantity": 25, "unit": "g", "emoji": "🥜" },
+          { "name": "Kashmiri chili and garam masala", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Ginger garlic paste", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Dried fenugreek leaves", "quantity": 1, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Spice-marinate chicken breast", "instruction": "Combine chicken breast cubes with yogurt, chili powder, garlic paste, and salt for tender sear moisture.", "timer_seconds": 900 },
+          { "title": "Poach and puree tomatoes with cashews", "instruction": "Simmer tomatoes, onions, cashews, and cardamom with 1 cup water until soft, then blend until velvety without heavy butter.", "timer_seconds": 720 },
+          { "title": "Grill or air-fry chicken", "instruction": "Roast marinated chicken on high heat until lightly browned outside while keeping the center tender.", "timer_seconds": 480 },
+          { "title": "Simmer sauce with modest butter", "instruction": "Bubble strained puree with the single tablespoon of butter and garam masala until fragrant.", "timer_seconds": 360 },
+          { "title": "Combine chicken off direct boil", "instruction": "Fold grilled chicken and whisked yogurt into warm (not boiling) sauce alongside crushed fenugreek.", "timer_seconds": 180 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "chicken-65",
+    "title": "Chicken 65",
+    "description": "Fiery crisp South Indian spiced chicken morsels crackling with fried curry leaves, green chilies, garlic, and ginger.",
+    "cuisine": "South Indian",
+    "category": "Snacks",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 25,
+    "cook_minutes": 20,
+    "servings": 3,
+    "image_url": "/dishes/chicken-65.webp",
+    "accent_color": "--color-dish-chicken-65",
+    "emoji": "🍗",
+    "status": "published",
+    "tags": ["south indian", "starter", "spicy", "crispy"],
+    "versions": {
+      "normal": {
+        "notes": "Deep-fried street-style crunch tempered in sizzling oil with curry leaves and split green chilies.",
+        "calories": 510,
+        "protein_g": 34.0,
+        "carbs_g": 26.0,
+        "fat_g": 29.0,
+        "fiber_g": 2.0,
+        "ingredients": [
+          { "name": "Boneless chicken thigh bites", "quantity": 500, "unit": "g", "emoji": "🍗" },
+          { "name": "Rice flour", "quantity": 3, "unit": "tbsp", "emoji": "🌾" },
+          { "name": "Cornstarch", "quantity": 3, "unit": "tbsp", "emoji": "🥣" },
+          { "name": "Thick curd", "quantity": 3, "unit": "tbsp", "emoji": "🥛" },
+          { "name": "Kashmiri chili powder", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Ginger garlic paste", "quantity": 1.5, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Fresh curry leaves", "quantity": 25, "unit": "leaves", "emoji": "🌿" },
+          { "name": "Slit green chilies", "quantity": 3, "unit": "chilies", "emoji": "🫑" },
+          { "name": "Onion rings and lemon wedges", "quantity": 1, "unit": "onion", "emoji": "🧅" }
+        ],
+        "steps": [
+          { "title": "Marinate spice-packed chicken", "instruction": "Mix chicken with curd, Kashmiri chili, turmeric, ginger garlic paste, salt, rice flour, and cornstarch into a clinging batter.", "timer_seconds": 1200 },
+          { "title": "Fry first batch crisp", "instruction": "Drop bites individually into medium-hot oil and fry until crisp, deep crimson, and cooked through.", "timer_seconds": 420 },
+          { "title": "Blister curry leaves and chilies", "instruction": "In 1 tsp oil, flash-crisp curry leaves and slit green chilies for aromatic crackling finish.", "timer_seconds": 60 },
+          { "title": "Toss together hot", "instruction": "Toss fried chicken quickly in the tempered pan and serve immediately with raw onion rings and lemon.", "timer_seconds": null },
+          { "title": "Plate sizzling warm", "instruction": "Spread onto a warm serving bowl so the crisp rice-flour shell stays audible.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Deep-frying replaced with high-heat air-frying using just 2 tsp oil total, lean chicken breast cubes, and light rice-flour crisp dust.",
+        "calories": 310,
+        "protein_g": 41.0,
+        "carbs_g": 18.0,
+        "fat_g": 7.5,
+        "fiber_g": 2.4,
+        "ingredients": [
+          { "name": "Skinless chicken breast bites", "quantity": 500, "unit": "g", "emoji": "🍗" },
+          { "name": "Rice flour", "quantity": 2, "unit": "tbsp", "emoji": "🌾" },
+          { "name": "Low-fat curd", "quantity": 3, "unit": "tbsp", "emoji": "🥛" },
+          { "name": "Kashmiri chili powder", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Ginger garlic paste", "quantity": 1.5, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Neutral cooking oil", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Fresh curry leaves", "quantity": 25, "unit": "leaves", "emoji": "🌿" },
+          { "name": "Slit green chilies", "quantity": 3, "unit": "chilies", "emoji": "🫑" }
+        ],
+        "steps": [
+          { "title": "Coat chicken in spiced curd", "instruction": "Combine lean chicken breast cubes with curd, chili, turmeric, ginger garlic paste, salt, and rice flour.", "timer_seconds": 900 },
+          { "title": "Mist basket and air-fry", "instruction": "Arrange pieces in a single layer brushed lightly with 1 tsp oil and air-fry at 200°C shaking halfway until crisp on edges.", "timer_seconds": 720 },
+          { "title": "Temper curry leaves dry-pan", "instruction": "Toast curry leaves, chopped garlic, and chilies in the remaining 1 tsp oil until aromatic.", "timer_seconds": 60 },
+          { "title": "Glaze quickly in tempering", "instruction": "Toss air-fried bites with the crackling leaves for 20 seconds so aroma clings cleanly.", "timer_seconds": null },
+          { "title": "Garnish crisp onion and lime", "instruction": "Finish with crisp shaved onion rings and fresh squeezed lime juice.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "margherita-pizza",
+    "title": "Margherita Pizza",
+    "description": "Crisp bubbly sourdough-style crust smeared with bright crushed San Marzano tomatoes, melted fresh mozzarella, and sweet basil leaves.",
+    "cuisine": "Italian",
+    "category": "Fast Food",
+    "diet_type": "veg",
+    "difficulty": "medium",
+    "prep_minutes": 35,
+    "cook_minutes": 15,
+    "servings": 2,
+    "image_url": "/dishes/pizza.webp",
+    "accent_color": "--color-dish-pizza",
+    "emoji": "🍕",
+    "status": "published",
+    "tags": ["italian", "pizza", "vegetarian", "cheese"],
+    "versions": {
+      "normal": {
+        "notes": "Generous fresh buffalo mozzarella torn over olive-oil glazed blistered white-flour dough.",
+        "calories": 670,
+        "protein_g": 26.0,
+        "carbs_g": 78.0,
+        "fat_g": 27.0,
+        "fiber_g": 4.0,
+        "ingredients": [
+          { "name": "Pizza dough ball", "quantity": 360, "unit": "g", "emoji": "🥖" },
+          { "name": "Crushed San Marzano tomatoes", "quantity": 180, "unit": "g", "emoji": "🍅" },
+          { "name": "Fresh mozzarella torn", "quantity": 180, "unit": "g", "emoji": "🧀" },
+          { "name": "Extra-virgin olive oil", "quantity": 2, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Fresh sweet basil leaves", "quantity": 12, "unit": "leaves", "emoji": "🌿" },
+          { "name": "Fine sea salt", "quantity": 1, "unit": "tsp", "emoji": "🧂" },
+          { "name": "Grated parmesan", "quantity": 2, "unit": "tbsp", "emoji": "🧀" }
+        ],
+        "steps": [
+          { "title": "Preheat baking stone blazing hot", "instruction": "Set oven and stone or heavy inverted tray to 250°C so the base puffs immediately.", "timer_seconds": 1200 },
+          { "title": "Crush bright raw sauce", "instruction": "Season crushed tomatoes lightly with sea salt and 1 tsp olive oil without overcooking.", "timer_seconds": null },
+          { "title": "Stretch rested dough gently", "instruction": "Press dough outward with fingertips from center, preserving an airy outer rim.", "timer_seconds": null },
+          { "title": "Top with tomato and mozzarella", "instruction": "Spread a thin ladle of tomato sauce, scatter drained torn mozzarella, parmesan, and basil.", "timer_seconds": null },
+          { "title": "Bake until leopard-spotted", "instruction": "Bake on scorching hot stone until crust chars lightly in spots and cheese bubbles.", "timer_seconds": 540 },
+          { "title": "Drizzle olive oil and slice", "instruction": "Add fresh basil leaves and drizzle remaining olive oil right before slicing cleanly.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Whole-grain thin-crust base, oil trimmed from 2 tbsp to 2 tsp, and part-skim mozzarella used cleanly.",
+        "calories": 450,
+        "protein_g": 28.0,
+        "carbs_g": 58.0,
+        "fat_g": 12.0,
+        "fiber_g": 7.5,
+        "ingredients": [
+          { "name": "Whole-wheat thin pizza base", "quantity": 260, "unit": "g", "emoji": "🌾" },
+          { "name": "Crushed San Marzano tomatoes", "quantity": 200, "unit": "g", "emoji": "🍅" },
+          { "name": "Part-skim shredded mozzarella", "quantity": 110, "unit": "g", "emoji": "🧀" },
+          { "name": "Extra-virgin olive oil", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Fresh sweet basil leaves", "quantity": 14, "unit": "leaves", "emoji": "🌿" },
+          { "name": "Garlic clove finely grated", "quantity": 1, "unit": "clove", "emoji": "🧄" }
+        ],
+        "steps": [
+          { "title": "Heat tray to 245°C", "instruction": "Warm a heavy sheet pan in the upper rack so crisp bottom browning happens fast.", "timer_seconds": 900 },
+          { "title": "Mix garlic tomato spread", "instruction": "Combine crushed tomatoes, grated garlic, and salt for lively flavor without added sugar.", "timer_seconds": null },
+          { "title": "Stretch thin whole-grain crust", "instruction": "Roll or press whole-wheat dough ultra-thin across parchment paper.", "timer_seconds": null },
+          { "title": "Dot mozzarella cleanly", "instruction": "Spread sauce cleanly and distribute part-skim mozzarella evenly for edge-to-edge melt.", "timer_seconds": null },
+          { "title": "Bake golden and garnish fresh", "instruction": "Bake until edges crisp and cheese browns lightly, then scatter fresh basil and mist oil.", "timer_seconds": 480 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ramen",
+    "title": "Ramen",
+    "description": "Steaming bowl of springy wheat noodles in deeply savory ginger-miso broth crowned with soft-boiled egg, seared prawns, and scallions.",
+    "cuisine": "Japanese",
+    "category": "Noodles",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 20,
+    "cook_minutes": 35,
+    "servings": 2,
+    "image_url": "/dishes/ramen.webp",
+    "accent_color": "--color-dish-ramen",
+    "emoji": "🍜",
+    "status": "published",
+    "tags": ["noodles", "soup", "japanese", "comfort"],
+    "versions": {
+      "normal": {
+        "notes": "Rich sesame-chili oil swirl and buttery soy broth with soft jammy egg and seared prawns.",
+        "calories": 590,
+        "protein_g": 33.0,
+        "carbs_g": 62.0,
+        "fat_g": 23.0,
+        "fiber_g": 4.5,
+        "ingredients": [
+          { "name": "Fresh wavy ramen noodles", "quantity": 240, "unit": "g", "emoji": "🍜" },
+          { "name": "Peeled tail-on prawns", "quantity": 180, "unit": "g", "emoji": "🍤" },
+          { "name": "Chicken or mushroom stock", "quantity": 850, "unit": "ml", "emoji": "🍲" },
+          { "name": "Large eggs", "quantity": 2, "unit": "eggs", "emoji": "🥚" },
+          { "name": "White miso paste", "quantity": 2, "unit": "tbsp", "emoji": "🥣" },
+          { "name": "Soy sauce", "quantity": 2, "unit": "tbsp", "emoji": "🥫" },
+          { "name": "Toasted sesame oil", "quantity": 1.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Bok choy and sliced scallions", "quantity": 100, "unit": "g", "emoji": "🥬" },
+          { "name": "Fresh ginger and garlic", "quantity": 2, "unit": "tbsp", "emoji": "🧄" }
+        ],
+        "steps": [
+          { "title": "Boil six-minute jammy eggs", "instruction": "Lower cold eggs gently into simmering water, cook cleanly for 6 minutes 30 seconds, then plunge immediately into ice water.", "timer_seconds": 390 },
+          { "title": "Bloom ginger, garlic, and sesame oil", "instruction": "Warm sesame oil in a saucepan, sear chopped garlic and ginger lightly, then pour in savory stock and soy sauce.", "timer_seconds": 180 },
+          { "title": "Whisk mellow miso tare", "instruction": "Simmer broth gently 10 minutes, take off boil, and whisk miso paste smooth without scorching.", "timer_seconds": 600 },
+          { "title": "Sear prawns and wilt greens", "instruction": "Flash-sear prawns in a skillet until pink and curled, tossing bok choy beside them to brighten.", "timer_seconds": 180 },
+          { "title": "Boil bouncy ramen noodles", "instruction": "Cook noodles separately in unsalted boiling water so broth stays clear, then shake dry cleanly.", "timer_seconds": 180 },
+          { "title": "Assemble hot steaming bowl", "instruction": "Swirl noodles into heated bowls, ladle miso broth high, nestle prawns, halved jammy eggs, and scallions.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Sesame oil trimmed to 1 tsp, extra leafy greens and shiitake mushrooms added for volume, and low-sodium soy with extra lean prawn protein.",
+        "calories": 430,
+        "protein_g": 38.0,
+        "carbs_g": 50.0,
+        "fat_g": 9.0,
+        "fiber_g": 6.5,
+        "ingredients": [
+          { "name": "Whole-grain ramen or soba noodles", "quantity": 200, "unit": "g", "emoji": "🍜" },
+          { "name": "Peeled prawns", "quantity": 220, "unit": "g", "emoji": "🍤" },
+          { "name": "Clear chicken or dashi broth", "quantity": 900, "unit": "ml", "emoji": "🍲" },
+          { "name": "Large eggs", "quantity": 2, "unit": "eggs", "emoji": "🥚" },
+          { "name": "White miso paste", "quantity": 2, "unit": "tbsp", "emoji": "🥣" },
+          { "name": "Reduced-sodium soy sauce", "quantity": 1.5, "unit": "tbsp", "emoji": "🥫" },
+          { "name": "Toasted sesame oil", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Bok choy, shiitake, and scallions", "quantity": 180, "unit": "g", "emoji": "🍄" }
+        ],
+        "steps": [
+          { "title": "Prepare soft-boiled eggs", "instruction": "Simmer eggs 6 minutes 30 seconds, cool in cold water, and peel carefully for creamy yolks.", "timer_seconds": 390 },
+          { "title": "Simmer clear ginger shiitake broth", "instruction": "Stew sliced ginger, garlic, and mushrooms in broth with low-sodium soy until deeply fragrant.", "timer_seconds": 600 },
+          { "title": "Stir miso off flame", "instruction": "Dissolve miso paste gently into warm broth using a ladle before poaching bok choy.", "timer_seconds": 120 },
+          { "title": "Poach prawns directly crisp", "instruction": "Drop prawns into warm broth or grill pan for 3 minutes until opaque and tender.", "timer_seconds": 180 },
+          { "title": "Boil whole-grain noodles and serve", "instruction": "Cook noodles al dente, arrange into bowls, ladle hot vegetable broth, finish with 1 tsp sesame oil.", "timer_seconds": 180 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "masala-dosa",
+    "title": "Masala Dosa",
+    "description": "Paper-thin fermented rice and lentil crepe crisped golden around spiced turmeric-potato masala cooked with curry leaves and mustard seeds.",
+    "cuisine": "South Indian",
+    "category": "Snacks",
+    "diet_type": "veg",
+    "difficulty": "medium",
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-yellow",
+    "emoji": "🥞",
+    "status": "published",
+    "tags": ["south indian", "breakfast", "crispy", "fermented", "vegan option"],
+    "versions": {
+      "normal": {
+        "notes": "Generously brushed with clarified ghee on cast iron for an audible restaurant crackle.",
+        "calories": 420,
+        "protein_g": 10.0,
+        "carbs_g": 64.0,
+        "fat_g": 14.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "Fermented idli-dosa batter", "quantity": 600, "unit": "ml", "emoji": "🥣" },
+          { "name": "Boiled peeled potatoes", "quantity": 400, "unit": "g", "emoji": "🥔" },
+          { "name": "Sliced yellow onions", "quantity": 150, "unit": "g", "emoji": "🧅" },
+          { "name": "Pure ghee for griddling", "quantity": 3, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Mustard seeds and urad dal", "quantity": 2, "unit": "tsp", "emoji": "🫘" },
+          { "name": "Turmeric powder", "quantity": 0.5, "unit": "tsp", "emoji": "✨" },
+          { "name": "Fresh curry leaves and green chili", "quantity": 12, "unit": "leaves", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Pop tempering in hot oil", "instruction": "Crack mustard seeds, toast urad dal, then toss sliced onions, curry leaves, and slit green chili until translucent.", "timer_seconds": 300 },
+          { "title": "Fold warm turmeric potato mash", "instruction": "Stir turmeric and salt, add roughly mashed boiled potatoes with 3 tbsp water, and cook until cohesive.", "timer_seconds": 240 },
+          { "title": "Season cast-iron tawa hot", "instruction": "Heat a flat iron pan, sprinkle a drop of water to test sizzle, and wipe clean.", "timer_seconds": null },
+          { "title": "Swirl crisp golden batter ring", "instruction": "Pour one ladle of batter center-out in smooth spirals until lacy and thin across the pan.", "timer_seconds": 150 },
+          { "title": "Brush ghee and fold over filling", "instruction": "Drizzle ghee along crispy edges, place spiced potato mound down the middle, and roll tight.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Ghee swapped for 2 tsp brushed cold-pressed sesame oil across all four dosas, with extra green peas mixed into potato filling.",
+        "calories": 310,
+        "protein_g": 11.0,
+        "carbs_g": 56.0,
+        "fat_g": 4.5,
+        "fiber_g": 6.2,
+        "ingredients": [
+          { "name": "Fermented rice-lentil batter", "quantity": 550, "unit": "ml", "emoji": "🥣" },
+          { "name": "Boiled potatoes plus green peas", "quantity": 400, "unit": "g", "emoji": "🫛" },
+          { "name": "Sliced onions", "quantity": 150, "unit": "g", "emoji": "🧅" },
+          { "name": "Sesame oil lightly brushed", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Mustard seeds and turmeric", "quantity": 1.5, "unit": "tsp", "emoji": "✨" },
+          { "name": "Curry leaves and green chili", "quantity": 12, "unit": "leaves", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Saute filling cleanly in 1 tsp oil", "instruction": "Pop mustard seeds, soften onions and curry leaves, then fold in green peas and lightly crushed boiled potato.", "timer_seconds": 300 },
+          { "title": "Pre-warm nonstick or seasoned tawa", "instruction": "Warm the griddle steadily over medium heat and mist with a damp cloth.", "timer_seconds": null },
+          { "title": "Spread thin batter spirals", "instruction": "Swirl batter wide until translucent and golden around margins without puddles.", "timer_seconds": 150 },
+          { "title": "Brush light oil mist", "instruction": "Dab a quarter-teaspoon of sesame oil only on dry edges as steam lifts the rim.", "timer_seconds": 60 },
+          { "title": "Spoon pea-potato masala and fold", "instruction": "Center the warm filling, fold flat, and serve hot with fresh coconut chutney or sambar.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "soft-steamed-idli",
+    "title": "Soft Steamed Idli",
+    "description": "Feather-light fermented rice and black lentil cakes steamed over boiling water until pillowy soft and gentle on the stomach.",
+    "cuisine": "South Indian",
+    "category": "Snacks",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-green",
+    "emoji": "⚪",
+    "status": "published",
+    "tags": ["south indian", "steamed", "fermented", "breakfast", "healthy"],
+    "versions": {
+      "normal": {
+        "notes": "Classic aerated rice-urad batter greased cleanly with ghee in steamed molds.",
+        "calories": 250,
+        "protein_g": 8.0,
+        "carbs_g": 46.0,
+        "fat_g": 4.0,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Airy fermented idli batter", "quantity": 700, "unit": "ml", "emoji": "🥣" },
+          { "name": "Melted ghee for greasing trays", "quantity": 2, "unit": "tsp", "emoji": "🧈" },
+          { "name": "Fine salt to taste", "quantity": 0.5, "unit": "tsp", "emoji": "🧂" },
+          { "name": "Warm water for steamer base", "quantity": 300, "unit": "ml", "emoji": "💧" }
+        ],
+        "steps": [
+          { "title": "Boil steamer water first", "instruction": "Fill the idli vessel base and heat until active rolling steam rises before inserting plates.", "timer_seconds": 240 },
+          { "title": "Grease indented plates lightly", "instruction": "Swipe melted ghee cleanly into every hollow so cooked cakes lift out whole.", "timer_seconds": null },
+          { "title": "Fold salt without deflating air", "instruction": "Gently stir batter twice only, preserving natural fermentation bubbles.", "timer_seconds": null },
+          { "title": "Spoon batter into rounds", "instruction": "Fill each depression three-quarters full to leave room for soft rise.", "timer_seconds": null },
+          { "title": "Steam under lid", "instruction": "Cover firmly and steam over medium-high heat until a wet toothpick emerges clean.", "timer_seconds": 600 },
+          { "title": "Cool slightly before unmolding", "instruction": "Rest trays 2 minutes out of steam, then scoop idlis with a wet spoon.", "timer_seconds": 120 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Half the white rice batter swapped for quick oats & soaked green moong, using damp cloth steaming with zero oil.",
+        "calories": 215,
+        "protein_g": 12.5,
+        "carbs_g": 38.0,
+        "fat_g": 1.5,
+        "fiber_g": 5.5,
+        "ingredients": [
+          { "name": "Oats and moong fermented batter", "quantity": 700, "unit": "ml", "emoji": "🌾" },
+          { "name": "Grated carrots folded in", "quantity": 60, "unit": "g", "emoji": "🥕" },
+          { "name": "Chopped fresh cilantro", "quantity": 2, "unit": "tbsp", "emoji": "🌿" },
+          { "name": "Salt to season", "quantity": 0.5, "unit": "tsp", "emoji": "🧂" }
+        ],
+        "steps": [
+          { "title": "Start rolling steam", "instruction": "Bring steamer water to a vigorous boil while prepping trays.", "timer_seconds": 240 },
+          { "title": "Fold carrots and herbs cleanly", "instruction": "Stir grated carrot and cilantro gently through aerated oats-moong batter.", "timer_seconds": null },
+          { "title": "Line plates with wet muslin", "instruction": "Lay damp clean muslin or wet hollows so cakes pop clean without any oil.", "timer_seconds": null },
+          { "title": "Spoon batter neatly", "instruction": "Portion evenly into every cup so all cakes steam at uniform speed.", "timer_seconds": null },
+          { "title": "Steam until springy", "instruction": "Cover tightly and steam 10 minutes until centers spring back lightly to touch.", "timer_seconds": 600 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "vegetable-sambar",
+    "title": "Vegetable Sambar",
+    "description": "Tangy tamarind and split pigeon-pea lentil stew brimming with tender drumsticks, carrots, shallots, and roasted sambar masala.",
+    "cuisine": "South Indian",
+    "category": "Curries",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-dish-biryani",
+    "emoji": "🍲",
+    "status": "published",
+    "tags": ["south indian", "lentils", "vegan", "comfort"],
+    "versions": {
+      "normal": {
+        "notes": "Finished with aromatic ghee tadka of crackling mustard seeds, curry leaves, and whole dried red chilies.",
+        "calories": 240,
+        "protein_g": 10.5,
+        "carbs_g": 34.0,
+        "fat_g": 7.0,
+        "fiber_g": 8.0,
+        "ingredients": [
+          { "name": "Split toor dal rinsed", "quantity": 180, "unit": "g", "emoji": "🫘" },
+          { "name": "Mixed carrots, shallots, and okra", "quantity": 300, "unit": "g", "emoji": "🥕" },
+          { "name": "Tamarind pulp strained", "quantity": 60, "unit": "ml", "emoji": "🥣" },
+          { "name": "Roasted sambar powder", "quantity": 2.5, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Ghee for aromatic tempering", "quantity": 1.5, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Mustard seeds, hing, curry leaves", "quantity": 2, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Chopped tomatoes", "quantity": 2, "unit": "medium", "emoji": "🍅" }
+        ],
+        "steps": [
+          { "title": "Pressure-cook soft toor dal", "instruction": "Simmer rinsed lentils with turmeric and water until completely soft and mashable smooth.", "timer_seconds": 720 },
+          { "title": "Simmer vegetables in tangy tamarind", "instruction": "Boil strained tamarind extract with carrots, shallots, tomatoes, and sambar powder until veggies turn tender.", "timer_seconds": 600 },
+          { "title": "Whisk mashed dal into stew", "instruction": "Fold soft whipped lentils into bubbling vegetables and simmer gently until flavors knit together.", "timer_seconds": 360 },
+          { "title": "Crack fragrant ghee tadka", "instruction": "Warm ghee in a small pan, crack mustard seeds, dried red chilies, pinch of hing, and crisp curry leaves.", "timer_seconds": 90 },
+          { "title": "Finish with fresh coriander", "instruction": "Pour sizzling tempering over stew, top with chopped cilantro, and rest 3 minutes covered.", "timer_seconds": 180 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Ghee swapped down to 1 tsp cold-pressed sesame oil, boosted vegetable weight, and sodium moderated cleanly.",
+        "calories": 195,
+        "protein_g": 11.5,
+        "carbs_g": 32.0,
+        "fat_g": 2.5,
+        "fiber_g": 9.5,
+        "ingredients": [
+          { "name": "Split toor dal", "quantity": 180, "unit": "g", "emoji": "🫘" },
+          { "name": "Extra mixed drumstick, carrot, pumpkin", "quantity": 420, "unit": "g", "emoji": "🥕" },
+          { "name": "Tamarind juice", "quantity": 60, "unit": "ml", "emoji": "🥣" },
+          { "name": "Sambar spice blend", "quantity": 2.5, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Cold-pressed sesame oil", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Mustard seeds and curry leaves", "quantity": 2, "unit": "tsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Cook lentils smooth", "instruction": "Simmer washed toor dal with turmeric and plenty of water, then mash smooth.", "timer_seconds": 720 },
+          { "title": "Boil extra colorful vegetables", "instruction": "Cook veggies, tomato, tamarind juice, and sambar powder together until fork-tender.", "timer_seconds": 600 },
+          { "title": "Combine and simmer gently", "instruction": "Stir mashed dal in carefully with hot water to reach silky spoonable body.", "timer_seconds": 360 },
+          { "title": "Flash-temper with single teaspoon oil", "instruction": "Toast mustard seeds and curry leaves cleanly in 1 tsp oil and fold into the stew.", "timer_seconds": 60 },
+          { "title": "Serve piping hot", "instruction": "Finish with fresh coriander leaves over brown rice or steamed idli.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "roasted-rava-upma",
+    "title": "Roasted Rava Upma",
+    "description": "Fluffy toasted semolina cooked cleanly with cashews, crisp mustard tempering, ginger, green chilies, and sweet green peas.",
+    "cuisine": "South Indian",
+    "category": "Snacks",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "servings": 3,
+    "image_url": "",
+    "accent_color": "--color-yellow",
+    "emoji": "🥣",
+    "status": "published",
+    "tags": ["breakfast", "quick", "south indian", "15 minute"],
+    "versions": {
+      "normal": {
+        "notes": "Toasted in melted ghee with golden roasted cashews for rich nutty aroma.",
+        "calories": 350,
+        "protein_g": 8.5,
+        "carbs_g": 52.0,
+        "fat_g": 12.0,
+        "fiber_g": 3.5,
+        "ingredients": [
+          { "name": "Coarse semolina (sooji/rava)", "quantity": 200, "unit": "g", "emoji": "🌾" },
+          { "name": "Pure ghee", "quantity": 2.5, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Whole raw cashews", "quantity": 25, "unit": "g", "emoji": "🥜" },
+          { "name": "Mustard seeds, chana & urad dal", "quantity": 2, "unit": "tsp", "emoji": "🫘" },
+          { "name": "Chopped onion and green peas", "quantity": 120, "unit": "g", "emoji": "🫛" },
+          { "name": "Minced ginger and curry leaves", "quantity": 1.5, "unit": "tbsp", "emoji": "🌿" },
+          { "name": "Hot boiling water", "quantity": 560, "unit": "ml", "emoji": "💧" }
+        ],
+        "steps": [
+          { "title": "Dry-roast semolina crisp", "instruction": "Toast semolina in a wide dry pan over medium-low heat stirring constantly until nutty fragrant without browning.", "timer_seconds": 300 },
+          { "title": "Crack spices and cashews in ghee", "instruction": "Melt 1.5 tbsp ghee, fry cashews golden, crack mustard seeds, lentils, ginger, chili, and curry leaves.", "timer_seconds": 180 },
+          { "title": "Soften onions and peas", "instruction": "Toss chopped onion and sweet green peas until onions become translucent.", "timer_seconds": 180 },
+          { "title": "Boil measured hot water", "instruction": "Pour boiling water plus salt into the tempered vegetables and bring back to a simmer.", "timer_seconds": 120 },
+          { "title": "Stir semolina steadily", "instruction": "Rain roasted rava slowly in a thin stream while stirring continuously to stay completely lump-free.", "timer_seconds": 180 },
+          { "title": "Steam fluff with remaining ghee", "instruction": "Cover over lowest heat for 2 minutes, drizzle remaining ghee, and fluff warm.", "timer_seconds": 120 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Semolina swapped with high-fiber broken wheat / millet-rava and loaded with diced vegetables using just 1 tsp oil.",
+        "calories": 245,
+        "protein_g": 9.5,
+        "carbs_g": 43.0,
+        "fat_g": 4.0,
+        "fiber_g": 7.5,
+        "ingredients": [
+          { "name": "Broken wheat or millet rava", "quantity": 180, "unit": "g", "emoji": "🌾" },
+          { "name": "Mixed carrots, beans, and green peas", "quantity": 200, "unit": "g", "emoji": "🥕" },
+          { "name": "Chopped onion and ginger", "quantity": 80, "unit": "g", "emoji": "🧅" },
+          { "name": "Neutral oil", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Mustard seeds and curry leaves", "quantity": 1.5, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Lemon juice and fresh cilantro", "quantity": 1, "unit": "tbsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Dry-toast grain fragrant", "instruction": "Toast broken wheat/millet rava gently in a dry pan until aromatic and warm.", "timer_seconds": 240 },
+          { "title": "Temper cleanly in 1 tsp oil", "instruction": "Pop mustard seeds and curry leaves, then toss onion, ginger, carrots, beans, and peas cleanly.", "timer_seconds": 240 },
+          { "title": "Simmer vegetables in water", "instruction": "Add measured boiling water and salt, simmering until diced carrots turn slightly tender.", "timer_seconds": 240 },
+          { "title": "Whisk in grain steadily", "instruction": "Stir toasted grain slowly into bubbling vegetable broth so every granule stays separate.", "timer_seconds": 240 },
+          { "title": "Cover steam and brighten", "instruction": "Steam covered 3 minutes off heat, fold lemon juice and cilantro through before serving.", "timer_seconds": 180 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "pepper-chicken-curry",
+    "title": "South Indian Pepper Chicken Curry",
+    "description": "Bold dark spiced curry simmering tender bone-in chicken with freshly cracked black peppercorns, shallots, fennel, and curry leaves.",
+    "cuisine": "South Indian",
+    "category": "Curries",
+    "diet_type": "non-veg",
+    "difficulty": "medium",
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-dish-chicken-65",
+    "emoji": "🍛",
+    "status": "published",
+    "tags": ["south indian", "pepper", "spicy", "high protein"],
+    "versions": {
+      "normal": {
+        "notes": "Cooked traditionally in cold-pressed gingelly oil with fried whole spices and rich onion gravy.",
+        "calories": 440,
+        "protein_g": 36.0,
+        "carbs_g": 12.0,
+        "fat_g": 27.0,
+        "fiber_g": 2.5,
+        "ingredients": [
+          { "name": "Chicken curry cut pieces", "quantity": 750, "unit": "g", "emoji": "🍗" },
+          { "name": "Freshly cracked black pepper", "quantity": 1.5, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Shallots sliced thin", "quantity": 250, "unit": "g", "emoji": "🧅" },
+          { "name": "Gingelly sesame oil", "quantity": 3, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Tomatoes finely chopped", "quantity": 150, "unit": "g", "emoji": "🍅" },
+          { "name": "Fennel seeds and coriander powder", "quantity": 2, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Ginger garlic paste and curry leaves", "quantity": 2, "unit": "tbsp", "emoji": "🧄" }
+        ],
+        "steps": [
+          { "title": "Toast fennel and crush pepper", "instruction": "Dry-roast fennel seeds and black peppercorns lightly, then pound coarsely in a mortar.", "timer_seconds": 120 },
+          { "title": "Caramelize shallots deeply", "instruction": "Heat sesame oil in a wide skillet and fry shallots, ginger garlic paste, and curry leaves until deep golden brown.", "timer_seconds": 480 },
+          { "title": "Cook spices and tomatoes", "instruction": "Stir tomatoes, turmeric, and coriander powder into shallots until soft and glossy.", "timer_seconds": 300 },
+          { "title": "Coat and sear chicken", "instruction": "Add chicken pieces cleanly over medium-high heat so surface seals and juices release.", "timer_seconds": 420 },
+          { "title": "Simmer covered tender", "instruction": "Add 1 cup warm water, cover, and braise until chicken pulls easily from the bone.", "timer_seconds": 900 },
+          { "title": "Toss coarse pepper finale", "instruction": "Scatter freshly pounded pepper-fennel mix, simmer 2 minutes uncovered, and serve piping hot.", "timer_seconds": 120 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Gingelly oil reduced from 3 tbsp to 2 tsp, lean skinless breast & thigh mix trimmed clean, and extra aromatics for body.",
+        "calories": 310,
+        "protein_g": 42.0,
+        "carbs_g": 11.0,
+        "fat_g": 9.5,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Trimmed skinless chicken pieces", "quantity": 750, "unit": "g", "emoji": "🍗" },
+          { "name": "Cracked black peppercorns", "quantity": 1.5, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Shallots and garlic sliced", "quantity": 280, "unit": "g", "emoji": "🧅" },
+          { "name": "Sesame oil", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Chopped tomatoes", "quantity": 180, "unit": "g", "emoji": "🍅" },
+          { "name": "Fresh curry leaves and fennel", "quantity": 2, "unit": "tsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Crack coarse pepper spice", "instruction": "Toast peppercorns and fennel seeds gently in a dry pan and grind coarsely.", "timer_seconds": 120 },
+          { "title": "Slow-sweat shallots with splash water", "instruction": "Saute shallots and curry leaves in 2 tsp oil, splashing tablespoons of water when sticking until caramelized.", "timer_seconds": 420 },
+          { "title": "Build spice tomato mash", "instruction": "Stir ginger garlic paste, chopped tomato, and turmeric into softened onions until jammy.", "timer_seconds": 300 },
+          { "title": "Braise lean chicken gently", "instruction": "Add trimmed chicken, toss well, add broth/water, and simmer covered on low heat.", "timer_seconds": 900 },
+          { "title": "Finish hot pepper glaze", "instruction": "Turn up heat briefly to thicken pan juices, fold pepper spice through, and serve with appam or rice.", "timer_seconds": 180 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "tempered-curd-rice",
+    "title": "Tempered Curd Rice",
+    "description": "Cool velvety yogurt-folded soft rice tempered with mustard seeds, grated ginger, crunchy pomegranate, and crisp curry leaves.",
+    "cuisine": "South Indian",
+    "category": "Biryani and Rice",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "servings": 2,
+    "image_url": "",
+    "accent_color": "--color-green",
+    "emoji": "🍚",
+    "status": "published",
+    "tags": ["cooling", "probiotic", "south indian", "quick"],
+    "versions": {
+      "normal": {
+        "notes": "Creamy yogurt tempered with melted ghee, cashews, milk splash, and jewel pomegranate pearls.",
+        "calories": 380,
+        "protein_g": 11.0,
+        "carbs_g": 54.0,
+        "fat_g": 13.0,
+        "fiber_g": 2.5,
+        "ingredients": [
+          { "name": "Soft cooked white rice cooled", "quantity": 300, "unit": "g", "emoji": "🍚" },
+          { "name": "Fresh smooth plain yogurt", "quantity": 220, "unit": "g", "emoji": "🥣" },
+          { "name": "Cold milk splash", "quantity": 60, "unit": "ml", "emoji": "🥛" },
+          { "name": "Ghee for tadka", "quantity": 1.5, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Mustard seeds, urad dal, curry leaves", "quantity": 1.5, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Pomegranate arils and grated ginger", "quantity": 3, "unit": "tbsp", "emoji": "🌺" }
+        ],
+        "steps": [
+          { "title": "Mash warm rice smooth", "instruction": "Press freshly cooked soft rice with a spoon while still slightly warm so it blends silky without lumps.", "timer_seconds": 120 },
+          { "title": "Cool rice cleanly before mixing", "instruction": "Allow rice to cool completely to room temperature so yogurt does not split or turn sour.", "timer_seconds": 480 },
+          { "title": "Fold yogurt and cold milk", "instruction": "Whisk yogurt, cold milk splash, and salt thoroughly into cooled rice until creamy.", "timer_seconds": null },
+          { "title": "Pop crisp ghee tadka", "instruction": "Crack mustard seeds, urad dal, minced ginger, chili, and curry leaves in warm ghee.", "timer_seconds": 90 },
+          { "title": "Top crisp seeds and pomegranate", "instruction": "Spoon hot crackling tempering and ruby pomegranate arils over top and serve cool.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Swapped creamy milk/excess ghee for low-fat Greek yogurt, 1 tsp oil tempering, and grated crisp cucumber & carrot crunch.",
+        "calories": 265,
+        "protein_g": 16.0,
+        "carbs_g": 42.0,
+        "fat_g": 3.5,
+        "fiber_g": 4.0,
+        "ingredients": [
+          { "name": "Soft cooked hand-pounded or brown rice", "quantity": 260, "unit": "g", "emoji": "🍚" },
+          { "name": "Plain low-fat Greek yogurt", "quantity": 240, "unit": "g", "emoji": "🥣" },
+          { "name": "Finely grated cucumber & carrot", "quantity": 100, "unit": "g", "emoji": "🥒" },
+          { "name": "Oil for quick tempering", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Mustard seeds and curry leaves", "quantity": 1, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Pomegranate arils", "quantity": 2, "unit": "tbsp", "emoji": "🌺" }
+        ],
+        "steps": [
+          { "title": "Cool cooked rice fully", "instruction": "Spread soft cooked brown or parboiled rice onto a plate until no steam remains.", "timer_seconds": 480 },
+          { "title": "Mix protein-rich yogurt", "instruction": "Fold chilled low-fat yogurt, grated cucumber, grated carrot, and pinch of salt thoroughly into rice.", "timer_seconds": null },
+          { "title": "Crack crisp seeds lightly", "instruction": "Heat 1 tsp oil and crack mustard seeds, curry leaves, and minced ginger cleanly.", "timer_seconds": 60 },
+          { "title": "Fold herbs and seeds", "instruction": "Top bowl with aromatic tempering, cilantro, and bright pomegranate pearls.", "timer_seconds": null },
+          { "title": "Serve lightly chilled", "instruction": "Enjoy right away or chill 15 minutes for cool soothing relief on hot days.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "paneer-butter-masala",
+    "title": "Paneer Butter Masala",
+    "description": "Pillow-soft cottage cheese cubes bathed in a bright spiced tomato-cashew butter sauce scented with green cardamom and kasuri methi.",
+    "cuisine": "North Indian",
+    "category": "Curries",
+    "diet_type": "veg",
+    "difficulty": "medium",
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-dish-butter-chicken",
+    "emoji": "🧀",
+    "status": "published",
+    "tags": ["vegetarian", "north indian", "paneer", "curry"],
+    "versions": {
+      "normal": {
+        "notes": "Rich restaurant-style gravy swirled with cream, salted butter, and pan-toasted paneer cubes.",
+        "calories": 520,
+        "protein_g": 18.0,
+        "carbs_g": 20.0,
+        "fat_g": 41.0,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Fresh paneer cubes", "quantity": 400, "unit": "g", "emoji": "🧀" },
+          { "name": "Ripe red tomatoes", "quantity": 550, "unit": "g", "emoji": "🍅" },
+          { "name": "Salted butter", "quantity": 50, "unit": "g", "emoji": "🧈" },
+          { "name": "Fresh whipping cream", "quantity": 90, "unit": "ml", "emoji": "🥛" },
+          { "name": "Cashews soaked", "quantity": 35, "unit": "g", "emoji": "🥜" },
+          { "name": "Ginger garlic paste and Kashmiri chili", "quantity": 2, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Crushed kasuri methi leaves", "quantity": 1, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Simmer tomato cashew mixture", "instruction": "Stew quartered tomatoes, chopped onion, cashews, and cardamom pods in 1 tbsp butter until soft.", "timer_seconds": 600 },
+          { "title": "Puree until velvet smooth", "instruction": "Cool slightly and blend thoroughly, straining through a mesh sieve cleanly.", "timer_seconds": null },
+          { "title": "Cook spices in butter", "instruction": "Warm remaining butter, stir ginger garlic paste and Kashmiri chili gently so color blooms without burning.", "timer_seconds": 90 },
+          { "title": "Bubble strained puree", "instruction": "Pour tomato puree in and simmer gently until sauce thickens lightly and coats a spoon.", "timer_seconds": 420 },
+          { "title": "Warm soft paneer cubes", "instruction": "Fold paneer cubes carefully in and let heat through so they soak sauce cleanly.", "timer_seconds": 240 },
+          { "title": "Finish cream and fenugreek", "instruction": "Swirl in cream and rub toasted kasuri methi between palms over top before serving.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Low-fat paneer used, butter trimmed down to 1 tbsp, cream replaced with soaked melon seeds + low-fat milk puree.",
+        "calories": 325,
+        "protein_g": 21.0,
+        "carbs_g": 18.0,
+        "fat_g": 18.0,
+        "fiber_g": 3.8,
+        "ingredients": [
+          { "name": "Low-fat firm paneer cubes", "quantity": 400, "unit": "g", "emoji": "🧀" },
+          { "name": "Ripe red tomatoes", "quantity": 600, "unit": "g", "emoji": "🍅" },
+          { "name": "Butter", "quantity": 15, "unit": "g", "emoji": "🧈" },
+          { "name": "Cashews and melon seeds soaked", "quantity": 25, "unit": "g", "emoji": "🥜" },
+          { "name": "Low-fat milk", "quantity": 80, "unit": "ml", "emoji": "🥛" },
+          { "name": "Kashmiri chili & garam masala", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Dried fenugreek leaves", "quantity": 1, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Soak paneer cubes in warm water", "instruction": "Submerge low-fat paneer pieces in hot salted water for 10 minutes so they remain bouncy and pillow soft without heavy cream.", "timer_seconds": 600 },
+          { "title": "Stew tomato seed gravy", "instruction": "Simmer tomatoes, onions, cardamom, soaked melon seeds, and cashews until fully softened.", "timer_seconds": 600 },
+          { "title": "Blend glossy oil-free base", "instruction": "Puree mixture finely with the splash of low-fat milk until smooth.", "timer_seconds": null },
+          { "title": "Simmer spices in 1 tbsp butter", "instruction": "Bloom ginger garlic paste and spices briefly in 1 tbsp butter, then fold puree in.", "timer_seconds": 300 },
+          { "title": "Fold paneer and fenugreek", "instruction": "Drain paneer into gravy, simmer gently 3 minutes, and finish with crushed fenugreek.", "timer_seconds": 180 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yellow-dal-tadka",
+    "title": "Yellow Dal Tadka",
+    "description": "Wholesome comforting yellow split lentils simmered until golden creamy and crowned with sizzling cumin-garlic red chili tadka.",
+    "cuisine": "North Indian",
+    "category": "Curries",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-yellow",
+    "emoji": "🥘",
+    "status": "published",
+    "tags": ["lentils", "everyday", "vegetarian", "high fiber"],
+    "versions": {
+      "normal": {
+        "notes": "Finished twice with generous smoky garlic ghee tempering over mashed toor and moong lentils.",
+        "calories": 295,
+        "protein_g": 13.0,
+        "carbs_g": 38.0,
+        "fat_g": 10.0,
+        "fiber_g": 8.5,
+        "ingredients": [
+          { "name": "Yellow toor & moong dal mixed", "quantity": 220, "unit": "g", "emoji": "🫘" },
+          { "name": "Chopped onion & tomatoes", "quantity": 220, "unit": "g", "emoji": "🍅" },
+          { "name": "Pure ghee", "quantity": 2.5, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Sliced garlic cloves", "quantity": 6, "unit": "cloves", "emoji": "🧄" },
+          { "name": "Whole cumin seeds & dried chilies", "quantity": 2, "unit": "tsp", "emoji": "🌶️" },
+          { "name": "Turmeric and fresh coriander", "quantity": 1, "unit": "tsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Rinse and pressure-cook dal", "instruction": "Wash lentils thoroughly and cook with turmeric, salt, and water until creamy smooth.", "timer_seconds": 720 },
+          { "title": "Saute tomato onion masala", "instruction": "Warm 1 tbsp ghee, soften onions, ginger, and chopped tomatoes with a pinch of garam masala.", "timer_seconds": 360 },
+          { "title": "Simmer dal with masala", "instruction": "Pour cooked lentils into the pan, thin with warm water if thick, and simmer gently.", "timer_seconds": 300 },
+          { "title": "Crack sizzling garlic tadka", "instruction": "Melt remaining ghee in a ladle, brown sliced garlic cleanly, add cumin seeds, whole chilies, and chili powder.", "timer_seconds": 90 },
+          { "title": "Pour aromatic tempering", "instruction": "Drizzle hot tadka directly over bowls of dal and scatter chopped cilantro.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Ghee scaled down to 2 tsp cold-pressed mustard or olive oil with chopped spinach wilted right into the simmer.",
+        "calories": 225,
+        "protein_g": 14.5,
+        "carbs_g": 36.0,
+        "fat_g": 3.0,
+        "fiber_g": 10.0,
+        "ingredients": [
+          { "name": "Split toor & yellow moong dal", "quantity": 220, "unit": "g", "emoji": "🫘" },
+          { "name": "Chopped fresh spinach leaves", "quantity": 120, "unit": "g", "emoji": "🥬" },
+          { "name": "Diced tomatoes & onion", "quantity": 220, "unit": "g", "emoji": "🍅" },
+          { "name": "Cold-pressed oil or ghee", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Sliced garlic & cumin seeds", "quantity": 1.5, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Lemon juice & cilantro", "quantity": 1, "unit": "tbsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Simmer washed lentils soft", "instruction": "Cook lentils gently with turmeric and chopped tomatoes until broken down smoothly.", "timer_seconds": 720 },
+          { "title": "Wilt crisp spinach into dal", "instruction": "Fold rinsed chopped spinach into hot lentils until bright emerald green and tender.", "timer_seconds": 180 },
+          { "title": "Toast light garlic cumin tadka", "instruction": "Warm 2 tsp oil, bloom cumin, sliced garlic, onion, and dried chili until fragrant.", "timer_seconds": 150 },
+          { "title": "Combine and rest briefly", "instruction": "Fold aromatic tadka smoothly through the pot with a squeeze of fresh lemon juice.", "timer_seconds": 60 },
+          { "title": "Serve piping hot", "instruction": "Pair cleanly with multigrain phulkas or steamed brown rice.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "spiced-chana-masala",
+    "title": "Spiced Chana Masala",
+    "description": "Tender protein-packed chickpeas simmered in tangy tomato, roasted coriander, ginger, and dried mango spice gravy.",
+    "cuisine": "North Indian",
+    "category": "Curries",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-accent",
+    "emoji": "🫘",
+    "status": "published",
+    "tags": ["vegan", "chickpeas", "north indian", "high protein", "high fiber"],
+    "versions": {
+      "normal": {
+        "notes": "Rich spiced Punjabi-style onion-tomato reduction simmered with ginger juliennes and butter finish.",
+        "calories": 360,
+        "protein_g": 14.0,
+        "carbs_g": 50.0,
+        "fat_g": 11.5,
+        "fiber_g": 11.5,
+        "ingredients": [
+          { "name": "Cooked white chickpeas", "quantity": 500, "unit": "g", "emoji": "🫘" },
+          { "name": "Crushed ripe tomatoes", "quantity": 320, "unit": "g", "emoji": "🍅" },
+          { "name": "Finely chopped onions", "quantity": 200, "unit": "g", "emoji": "🧅" },
+          { "name": "Neutral cooking oil or ghee", "quantity": 2.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Chana masala powder & amchur", "quantity": 2, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Fresh ginger juliennes & coriander", "quantity": 2, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Brown finely chopped onions", "instruction": "Warm oil with bay leaf and cumin seeds, cooking finely diced onions cleanly until rich golden.", "timer_seconds": 480 },
+          { "title": "Simmer tomato spice paste", "instruction": "Fold ginger garlic paste, chana masala, and tomatoes, simmering until thickened deeply.", "timer_seconds": 420 },
+          { "title": "Simmer chickpeas gently", "instruction": "Stir chickpeas and 1.5 cups cooking broth, crushing a small spoonful lightly to thicken gravy naturally.", "timer_seconds": 600 },
+          { "title": "Finish tangy mango spice", "instruction": "Stir dried mango powder (amchur) and roasted cumin through simmering chickpeas.", "timer_seconds": 120 },
+          { "title": "Garnish ginger and lime", "instruction": "Top with crisp ginger matchsticks, chopped cilantro, and onion wedges.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Oil dropped cleanly to 1 tsp, extra spinach leaves folded in, and natural chickpea mash keeps sauce creamy.",
+        "calories": 285,
+        "protein_g": 15.0,
+        "carbs_g": 48.0,
+        "fat_g": 4.0,
+        "fiber_g": 12.5,
+        "ingredients": [
+          { "name": "Cooked white chickpeas", "quantity": 520, "unit": "g", "emoji": "🫘" },
+          { "name": "Crushed tomatoes", "quantity": 350, "unit": "g", "emoji": "🍅" },
+          { "name": "Finely chopped onions", "quantity": 200, "unit": "g", "emoji": "🧅" },
+          { "name": "Oil", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Chana masala and amchur", "quantity": 2, "unit": "tbsp", "emoji": "🌶️" },
+          { "name": "Baby spinach folded", "quantity": 100, "unit": "g", "emoji": "🥬" }
+        ],
+        "steps": [
+          { "title": "Sweat onions with water splashes", "instruction": "Soften cumin and chopped onions in 1 tsp oil over medium heat, adding water splashes as pan dries.", "timer_seconds": 420 },
+          { "title": "Cook ginger and tomato puree", "instruction": "Stir chana spice, garlic, and crushed tomato until smooth and aromatic.", "timer_seconds": 360 },
+          { "title": "Braise chickpeas thick", "instruction": "Mash 2 tbsp chickpeas gently and fold all chickpeas with cooking liquid to simmer cozy.", "timer_seconds": 600 },
+          { "title": "Wilt vibrant spinach", "instruction": "Fold chopped baby spinach and amchur into hot stew right before lifting off stove.", "timer_seconds": 120 },
+          { "title": "Brighten with lemon juice", "instruction": "Finish generously with fresh lemon and chopped cilantro.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "creamy-palak-paneer",
+    "title": "Creamy Palak Paneer",
+    "description": "Vibrant emerald spinach puree scented with roasted cumin and garlic enveloping tender cubes of fresh paneer cheese.",
+    "cuisine": "North Indian",
+    "category": "Curries",
+    "diet_type": "veg",
+    "difficulty": "medium",
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-green",
+    "emoji": "🥬",
+    "status": "published",
+    "tags": ["vegetarian", "spinach", "paneer", "north indian", "iron rich"],
+    "versions": {
+      "normal": {
+        "notes": "Silky blanched spinach enriched with pan-seared paneer cubes, heavy cream drizzle, and butter garlic tadka.",
+        "calories": 430,
+        "protein_g": 19.0,
+        "carbs_g": 14.0,
+        "fat_g": 33.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "Fresh baby spinach bunches", "quantity": 450, "unit": "g", "emoji": "🥬" },
+          { "name": "Firm paneer cubed", "quantity": 350, "unit": "g", "emoji": "🧀" },
+          { "name": "Heavy cream", "quantity": 60, "unit": "ml", "emoji": "🥛" },
+          { "name": "Pure ghee or butter", "quantity": 2.5, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Onion, garlic & green chili", "quantity": 140, "unit": "g", "emoji": "🧄" },
+          { "name": "Garam masala & cumin seeds", "quantity": 2, "unit": "tsp", "emoji": "🌶️" }
+        ],
+        "steps": [
+          { "title": "Blanch vibrant spinach quickly", "instruction": "Drop washed spinach into boiling water for 90 seconds, then plunge immediately into ice water to lock green color.", "timer_seconds": 120 },
+          { "title": "Blend smooth with chili", "instruction": "Puree chilled spinach with green chili cleanly until silky smooth.", "timer_seconds": null },
+          { "title": "Sear paneer lightly", "instruction": "Toast paneer cubes in 1 tbsp ghee until lightly golden and lift aside.", "timer_seconds": 180 },
+          { "title": "Saute cumin, garlic & onion", "instruction": "Cook chopped onion and abundant garlic in remaining ghee until golden fragrant.", "timer_seconds": 300 },
+          { "title": "Simmer spinach puree gently", "instruction": "Pour spinach puree into pan, season lightly with garam masala and salt, simmering gently 4 minutes.", "timer_seconds": 240 },
+          { "title": "Fold paneer and swirl cream", "instruction": "Gently stir toasted paneer and heavy cream through hot palak before serving.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Heavy cream removed completely, low-fat paneer used un-fried, and ghee pared down to 1.5 tsp.",
+        "calories": 265,
+        "protein_g": 22.0,
+        "carbs_g": 12.0,
+        "fat_g": 14.0,
+        "fiber_g": 5.5,
+        "ingredients": [
+          { "name": "Fresh washed spinach", "quantity": 500, "unit": "g", "emoji": "🥬" },
+          { "name": "Low-fat paneer cubes", "quantity": 350, "unit": "g", "emoji": "🧀" },
+          { "name": "Low-fat yogurt whisked", "quantity": 40, "unit": "g", "emoji": "🥣" },
+          { "name": "Ghee or olive oil", "quantity": 1.5, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Minced garlic, onion & green chili", "quantity": 150, "unit": "g", "emoji": "🧄" },
+          { "name": "Cumin seeds & garam masala", "quantity": 2, "unit": "tsp", "emoji": "🌶️" }
+        ],
+        "steps": [
+          { "title": "Blanch and shock spinach", "instruction": "Wilt spinach briefly in hot water and cool directly under ice water so greens stay bright.", "timer_seconds": 120 },
+          { "title": "Blend spinach without cream", "instruction": "Puree blanched spinach with a tiny splash of warm water and green chili.", "timer_seconds": null },
+          { "title": "Toast aromatic garlic cumin", "instruction": "Cook cumin seeds, onion, and garlic slowly in 1.5 tsp oil until softened sweet.", "timer_seconds": 300 },
+          { "title": "Warm puree with paneer", "instruction": "Fold spinach puree and fresh low-fat paneer into pan gently for 4 minutes.", "timer_seconds": 240 },
+          { "title": "Swirl yogurt off heat", "instruction": "Take pan off stove, fold whisked yogurt cleanly for mellow creamy mouthfeel.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "egg-fried-rice",
+    "title": "Wok Egg Fried Rice",
+    "description": "Smoky high-heat tossed grains dancing with fluffy scrambled eggs, sweet corn, crisp scallions, garlic, and savory dark soy glaze.",
+    "cuisine": "Asian",
+    "category": "Biryani and Rice",
+    "diet_type": "non-veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 12,
+    "servings": 2,
+    "image_url": "",
+    "accent_color": "--color-dish-burger",
+    "emoji": "🍳",
+    "status": "published",
+    "tags": ["asian", "quick", "15 minute", "rice", "eggs"],
+    "versions": {
+      "normal": {
+        "notes": "Classic high-flame wok style tossed with toasted sesame oil and extra savory oil.",
+        "calories": 480,
+        "protein_g": 18.0,
+        "carbs_g": 60.0,
+        "fat_g": 18.0,
+        "fiber_g": 3.0,
+        "ingredients": [
+          { "name": "Day-old chilled cooked jasmine rice", "quantity": 360, "unit": "g", "emoji": "🍚" },
+          { "name": "Large eggs beaten", "quantity": 3, "unit": "eggs", "emoji": "🥚" },
+          { "name": "Neutral wok oil & sesame oil", "quantity": 2.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Mixed peas, carrots & sweet corn", "quantity": 100, "unit": "g", "emoji": "🌽" },
+          { "name": "Minced garlic & scallion whites", "quantity": 3, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Light soy sauce & white pepper", "quantity": 2, "unit": "tbsp", "emoji": "🥫" }
+        ],
+        "steps": [
+          { "title": "Loosen chilled rice grains", "instruction": "Fluff cold rice cleanly with dry hands beforehand so grains hit the hot wok separate and springy.", "timer_seconds": null },
+          { "title": "Soft-scramble eggs hot", "instruction": "Swirl half the oil into screaming-hot pan, scramble eggs quickly into soft curds, and slide aside.", "timer_seconds": 60 },
+          { "title": "Flash-sear aromatics & veggies", "instruction": "Cook garlic, onion whites, carrots, and peas briskly for 1 minute without steaming.", "timer_seconds": 60 },
+          { "title": "Toss cold rice over high heat", "instruction": "Spread rice across hot steel and fry undisturbed 45 seconds between quick tosses for wok aroma.", "timer_seconds": 180 },
+          { "title": "Season soy & sesame finale", "instruction": "Splash soy sauce down pan wall, fold eggs back in, and top briskly with green scallion tops.", "timer_seconds": 60 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Oil dropped cleanly to 1.5 tsp, extra egg whites + diced vegetables added for protein and volume, plus brown rice.",
+        "calories": 355,
+        "protein_g": 23.0,
+        "carbs_g": 46.0,
+        "fat_g": 8.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "Cooked cooled brown or parboiled rice", "quantity": 300, "unit": "g", "emoji": "🍚" },
+          { "name": "Whole eggs plus 2 egg whites", "quantity": 2, "unit": "eggs + whites", "emoji": "🥚" },
+          { "name": "Carrots, beans, broccoli & peas", "quantity": 180, "unit": "g", "emoji": "🥦" },
+          { "name": "Sesame oil", "quantity": 1.5, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Garlic, ginger & scallions", "quantity": 3, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Reduced-sodium soy sauce", "quantity": 1.5, "unit": "tbsp", "emoji": "🥫" }
+        ],
+        "steps": [
+          { "title": "Heat nonstick wok cleanly", "instruction": "Bring nonstick wok to medium-high heat brushed with half teaspoon oil.", "timer_seconds": 60 },
+          { "title": "Scramble egg and white mix", "instruction": "Pour whisked whole eggs and whites in, softly folding into ribbons and transferring out.", "timer_seconds": 90 },
+          { "title": "Stir-fry crunchy diced vegetables", "instruction": "Cook minced garlic, ginger, finely diced carrots, broccoli florets, and peas briskly 2 minutes.", "timer_seconds": 120 },
+          { "title": "Fold cooled brown rice crisp", "instruction": "Spread cooled grains in with reduced-sodium soy and toss continuously 3 minutes.", "timer_seconds": 180 },
+          { "title": "Return eggs and finish herbs", "instruction": "Fold soft eggs, remaining sesame oil, pepper, and fresh green scallions neatly together.", "timer_seconds": 60 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "creamy-tomato-penne-pasta",
+    "title": "Creamy Tomato Penne Pasta",
+    "description": "Al dente ribbed penne coated in garlicky roasted tomato basil sauce swirled lightly silky with herbs and parmesan.",
+    "cuisine": "Italian",
+    "category": "Noodles",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "servings": 3,
+    "image_url": "",
+    "accent_color": "--color-dish-pizza",
+    "emoji": "🍝",
+    "status": "published",
+    "tags": ["italian", "pasta", "vegetarian", "comfort"],
+    "versions": {
+      "normal": {
+        "notes": "Rich tomato rose sauce crafted with olive oil, cream splash, and freshly grated parmesan cheese.",
+        "calories": 530,
+        "protein_g": 16.0,
+        "carbs_g": 68.0,
+        "fat_g": 21.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "Durum wheat penne pasta", "quantity": 270, "unit": "g", "emoji": "🍝" },
+          { "name": "Crushed ripe plum tomatoes", "quantity": 400, "unit": "g", "emoji": "🍅" },
+          { "name": "Heavy cream", "quantity": 90, "unit": "ml", "emoji": "🥛" },
+          { "name": "Extra-virgin olive oil", "quantity": 2, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Sliced garlic & red chili flakes", "quantity": 4, "unit": "cloves", "emoji": "🧄" },
+          { "name": "Grated parmesan & fresh basil", "quantity": 40, "unit": "g", "emoji": "🧀" }
+        ],
+        "steps": [
+          { "title": "Boil salted pasta water", "instruction": "Cook penne in generously salted boiling water until 1 minute shy of al dente, saving a mug of starchy pasta water.", "timer_seconds": 540 },
+          { "title": "Infuse garlic olive oil", "instruction": "Warm olive oil slowly with sliced garlic and red pepper flakes until aromatic pale golden.", "timer_seconds": 120 },
+          { "title": "Simmer sweet crushed tomatoes", "instruction": "Pour crushed tomatoes cleanly into skillet and simmer until thickened slightly and fragrant.", "timer_seconds": 420 },
+          { "title": "Swirl silky cream finish", "instruction": "Lower stove heat and stir heavy cream cleanly into tomato sauce until rose-pink.", "timer_seconds": 120 },
+          { "title": "Emulsify penne with starchy water", "instruction": "Toss hot drained pasta, parmesan, basil, and splashes of starchy cooking water until glossy clinging.", "timer_seconds": 120 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Whole-wheat penne paired with blended cottage-cheese & starchy pasta-water emulsion replacing heavy cream completely.",
+        "calories": 385,
+        "protein_g": 21.0,
+        "carbs_g": 58.0,
+        "fat_g": 7.0,
+        "fiber_g": 9.0,
+        "ingredients": [
+          { "name": "Whole-wheat penne pasta", "quantity": 240, "unit": "g", "emoji": "🌾" },
+          { "name": "Crushed plum tomatoes & bell pepper", "quantity": 450, "unit": "g", "emoji": "🍅" },
+          { "name": "Low-fat cottage cheese blended", "quantity": 100, "unit": "g", "emoji": "🥣" },
+          { "name": "Extra-virgin olive oil", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Garlic cloves & chili flakes", "quantity": 4, "unit": "cloves", "emoji": "🧄" },
+          { "name": "Fresh spinach & torn basil", "quantity": 80, "unit": "g", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Boil whole-wheat penne", "instruction": "Simmer whole-wheat pasta in salted water until chewy tender, saving 100 ml pasta cooking liquid.", "timer_seconds": 600 },
+          { "title": "Cook garlicky tomato sauce", "instruction": "Saute minced garlic and chili flakes in 2 tsp olive oil, then simmer crushed tomatoes 6 minutes.", "timer_seconds": 360 },
+          { "title": "Blend cottage cheese smooth", "instruction": "Whizz cottage cheese cleanly with warm pasta water into a silky zero-cream sauce booster.", "timer_seconds": null },
+          { "title": "Wilt spinach gently", "instruction": "Take tomato pan off high heat, fold baby spinach and blended cottage cheese until creamy rose.", "timer_seconds": 90 },
+          { "title": "Toss pasta and basil leaves", "instruction": "Fold penne cleanly into creamy sauce until coated, adding fresh sweet basil before plating.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "veg-hakka-noodles",
+    "title": "Stir-Fried Veg Hakka Noodles",
+    "description": "Springy street-style noodles wok-tossed briskly with crunchy julienned bell peppers, cabbage, carrots, garlic, and green chili vinegar.",
+    "cuisine": "Indo-Chinese",
+    "category": "Noodles",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 15,
+    "cook_minutes": 12,
+    "servings": 3,
+    "image_url": "",
+    "accent_color": "--color-accent",
+    "emoji": "🥢",
+    "status": "published",
+    "tags": ["indo-chinese", "noodles", "vegan", "street food"],
+    "versions": {
+      "normal": {
+        "notes": "Classic smoky high-flame wok style coated lightly in sesame & neutral frying oil.",
+        "calories": 440,
+        "protein_g": 11.0,
+        "carbs_g": 68.0,
+        "fat_g": 14.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "Boiled wheat hakka noodles", "quantity": 300, "unit": "g", "emoji": "🍜" },
+          { "name": "Julienned cabbage, carrot & peppers", "quantity": 280, "unit": "g", "emoji": "🫑" },
+          { "name": "Minced garlic, ginger & green chilies", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Cooking oil & sesame oil", "quantity": 2.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Dark soy sauce & chili vinegar", "quantity": 2.5, "unit": "tbsp", "emoji": "🥫" },
+          { "name": "Spring onion greens sliced", "quantity": 4, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Parboil and oil-coat noodles", "instruction": "Boil hakka noodles until 90 percent cooked, rinse cold immediately, and toss with 1 tsp oil so strands stay loose.", "timer_seconds": 300 },
+          { "title": "Blast aromatics over high flame", "instruction": "Heat oil smoking hot in a wide wok, sizzling minced ginger, garlic, chili, and onion whites 20 seconds.", "timer_seconds": 30 },
+          { "title": "Stir-fry crisp vegetables", "instruction": "Toss shredded cabbage, peppers, and carrots on fierce flame for 2 minutes keeping crisp snap.", "timer_seconds": 120 },
+          { "title": "Toss noodles high", "instruction": "Drop cooled noodles over veggies and splash soy sauce, chili vinegar, black pepper, and salt cleanly.", "timer_seconds": 150 },
+          { "title": "Finish smoky scallion crunch", "instruction": "Keep lifting with tongs 1 minute until hot through, top generously with spring onion greens.", "timer_seconds": 60 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Whole-wheat noodles paired with double crunchy vegetable strips, cubed grilled tofu for protein, and only 2 tsp total oil.",
+        "calories": 345,
+        "protein_g": 17.5,
+        "carbs_g": 52.0,
+        "fat_g": 7.0,
+        "fiber_g": 8.0,
+        "ingredients": [
+          { "name": "Whole-wheat noodles boiled", "quantity": 240, "unit": "g", "emoji": "🌾" },
+          { "name": "Cabbage, carrot, bell pepper & bean sprouts", "quantity": 360, "unit": "g", "emoji": "🥕" },
+          { "name": "Seared firm tofu strips", "quantity": 160, "unit": "g", "emoji": "🧊" },
+          { "name": "Sesame oil", "quantity": 2, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Ginger, garlic & chilies minced", "quantity": 2, "unit": "tbsp", "emoji": "🧄" },
+          { "name": "Low-sodium soy sauce & rice vinegar", "quantity": 2, "unit": "tbsp", "emoji": "🥫" }
+        ],
+        "steps": [
+          { "title": "Crisp tofu strips lightly", "instruction": "Brown firm tofu batons dry in a nonstick wok brushed with half a teaspoon of sesame oil.", "timer_seconds": 240 },
+          { "title": "Boil and shock whole-wheat noodles", "instruction": "Simmer whole-wheat noodles just shy of tender, drain cleanly, and rinse cold.", "timer_seconds": 300 },
+          { "title": "Wok-toss colorful crunchy vegetables", "instruction": "Warm remaining 1.5 tsp oil, cook garlic and ginger, then flash-toss vegetables so color stays vivid.", "timer_seconds": 150 },
+          { "title": "Glaze noodles with vinegar soy", "instruction": "Fold noodles, seared tofu, bean sprouts, low-sodium soy, and rice vinegar together cleanly.", "timer_seconds": 120 },
+          { "title": "Serve piping crisp", "instruction": "Top generously with scallions and cracked black pepper straight from the wok.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "crispy-potato-samosa",
+    "title": "Crispy Potato Samosa",
+    "description": "Flaky carom-seed pastry triangles stuffed tightly with cumin-spiced smashed potatoes and sweet green peas.",
+    "cuisine": "North Indian",
+    "category": "Snacks",
+    "diet_type": "veg",
+    "difficulty": "hard",
+    "prep_minutes": 35,
+    "cook_minutes": 25,
+    "servings": 4,
+    "image_url": "",
+    "accent_color": "--color-dish-biryani",
+    "emoji": "🥟",
+    "status": "published",
+    "tags": ["snack", "street food", "festive", "vegetarian"],
+    "versions": {
+      "normal": {
+        "notes": "Slow deep-fried crisp blister-free golden maida crust packed with warm masala aloo.",
+        "calories": 470,
+        "protein_g": 8.5,
+        "carbs_g": 56.0,
+        "fat_g": 24.0,
+        "fiber_g": 5.0,
+        "ingredients": [
+          { "name": "All-purpose flour", "quantity": 250, "unit": "g", "emoji": "🌾" },
+          { "name": "Melted ghee for pastry", "quantity": 4, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Boiled potatoes roughly broken", "quantity": 420, "unit": "g", "emoji": "🥔" },
+          { "name": "Sweet green peas", "quantity": 90, "unit": "g", "emoji": "🫛" },
+          { "name": "Carom seeds (ajwain) & crushed coriander", "quantity": 2, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Amchur, garam masala & green chili", "quantity": 2, "unit": "tsp", "emoji": "🌶️" }
+        ],
+        "steps": [
+          { "title": "Rub ghee into pastry dough", "instruction": "Work melted ghee thoroughly into salted flour and carom seeds until sandy clumps hold together, then knead stiff with cool water.", "timer_seconds": 300 },
+          { "title": "Rest covered dough cleanly", "instruction": "Cover tight dough under a damp cloth so gluten relaxes cleanly for crisp rolling.", "timer_seconds": 1200 },
+          { "title": "Cook spiced potato pea masala", "instruction": "Bloom cumin, crushed coriander seeds, ginger, and chilies, then toast broken potatoes and peas with amchur until cooled.", "timer_seconds": 420 },
+          { "title": "Shape sealed triangles", "instruction": "Roll oval discs, cut halves cleanly, curl wet-rimmed cones, fill masala, and pleat shut firmly.", "timer_seconds": 600 },
+          { "title": "Slow-fry crisp golden", "instruction": "Fry gently in barely warm-to-medium oil without crowding until flaky golden throughout.", "timer_seconds": 600 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Pastry uses whole-wheat & oat crust misted lightly and air-fried crisp instead of deep-fried; filling adds chickpeas for fiber & protein.",
+        "calories": 280,
+        "protein_g": 10.5,
+        "carbs_g": 48.0,
+        "fat_g": 5.5,
+        "fiber_g": 7.5,
+        "ingredients": [
+          { "name": "Whole-wheat flour & fine oat flour", "quantity": 220, "unit": "g", "emoji": "🌾" },
+          { "name": "Cold-pressed oil for dough", "quantity": 1.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Boiled potatoes & crushed chickpeas", "quantity": 380, "unit": "g", "emoji": "🥔" },
+          { "name": "Green peas", "quantity": 100, "unit": "g", "emoji": "🫛" },
+          { "name": "Carom seeds & coriander seeds", "quantity": 2, "unit": "tsp", "emoji": "🌿" },
+          { "name": "Amchur, chili & ginger", "quantity": 2, "unit": "tsp", "emoji": "🌶️" }
+        ],
+        "steps": [
+          { "title": "Knead firm whole-grain crust", "instruction": "Rub 1.5 tbsp oil into whole-wheat blend, ajwain, and salt, binding slowly with cold water into stiff dough.", "timer_seconds": 900 },
+          { "title": "Saute fiber-rich masala", "instruction": "Cook cumin, ginger, peas, chickpeas, and potatoes dry cleanly with spice blend and cool fully.", "timer_seconds": 360 },
+          { "title": "Fold crisp cones neatly", "instruction": "Roll ovals thin, halve, seal cones with water, pack masala, and press pleats tightly shut.", "timer_seconds": 480 },
+          { "title": "Mist oil and bake/air-fry", "instruction": "Brush very lightly with oil and air-fry at 185°C flipping once until brittle crisp.", "timer_seconds": 960 },
+          { "title": "Serve hot with mint chutney", "instruction": "Rest 2 minutes on wire rack so crust keeps crunch cleanly.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "warm-cardamom-gulab-jamun",
+    "title": "Warm Cardamom Gulab Jamun",
+    "description": "Melt-in-mouth browned milk dumplings gently soaked in warm rose-water and green cardamom saffron syrup.",
+    "cuisine": "Indian",
+    "category": "Desserts",
+    "diet_type": "veg",
+    "difficulty": "medium",
+    "prep_minutes": 20,
+    "cook_minutes": 25,
+    "servings": 6,
+    "image_url": "",
+    "accent_color": "--color-dish-burger",
+    "emoji": "🍮",
+    "status": "published",
+    "tags": ["dessert", "festive", "sweet", "cardamom"],
+    "versions": {
+      "normal": {
+        "notes": "Traditional ghee deep-fried milk-solid balls steeped thoroughly in warm sugar rose syrup.",
+        "calories": 385,
+        "protein_g": 5.5,
+        "carbs_g": 54.0,
+        "fat_g": 16.5,
+        "fiber_g": 0.5,
+        "ingredients": [
+          { "name": "Full-cream milk powder", "quantity": 180, "unit": "g", "emoji": "🥛" },
+          { "name": "All-purpose flour", "quantity": 45, "unit": "g", "emoji": "🌾" },
+          { "name": "Melted ghee", "quantity": 2, "unit": "tbsp", "emoji": "🧈" },
+          { "name": "Warm milk for soft dough", "quantity": 75, "unit": "ml", "emoji": "🥛" },
+          { "name": "Granulated sugar", "quantity": 240, "unit": "g", "emoji": "🍯" },
+          { "name": "Crushed cardamom, saffron & rose water", "quantity": 2, "unit": "tsp", "emoji": "🌺" }
+        ],
+        "steps": [
+          { "title": "Simmer sticky-stage syrup", "instruction": "Boil sugar, equal water, crushed cardamom pods, and saffron cleanly for 6 minutes until gently tacky, finishing with rose water.", "timer_seconds": 360 },
+          { "title": "Fold tender milk dough", "instruction": "Mix milk powder, flour, pinch of baking powder, and ghee, folding warm milk gently without kneading hard.", "timer_seconds": 300 },
+          { "title": "Roll smooth crack-free spheres", "instruction": "Divide into 18 smooth rounds between lightly greased palms so balls never burst in frying.", "timer_seconds": null },
+          { "title": "Slow-fry even caramel brown", "instruction": "Submerge balls in low-medium warm ghee swirling oil gently around them until deep golden mahogany.", "timer_seconds": 480 },
+          { "title": "Soak in warm syrup", "instruction": "Drop hot dumplings straight into warm (not boiling) syrup and rest covered cleanly.", "timer_seconds": 1800 }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Baked/pan-roasted in an appe/paniyaram pan instead of deep-frying; syrup uses modest coconut-jaggery glaze and 50% less sugar.",
+        "calories": 195,
+        "protein_g": 7.5,
+        "carbs_g": 30.0,
+        "fat_g": 5.0,
+        "fiber_g": 1.5,
+        "ingredients": [
+          { "name": "Skim milk powder & almond flour", "quantity": 160, "unit": "g", "emoji": "🥛" },
+          { "name": "Whole-wheat flour", "quantity": 40, "unit": "g", "emoji": "🌾" },
+          { "name": "Ghee lightly brushed", "quantity": 2, "unit": "tsp", "emoji": "🧈" },
+          { "name": "Warm skim milk", "quantity": 80, "unit": "ml", "emoji": "🥛" },
+          { "name": "Unrefined date sugar or jaggery", "quantity": 100, "unit": "g", "emoji": "🍯" },
+          { "name": "Cardamom, saffron & rose water", "quantity": 2, "unit": "tsp", "emoji": "🌺" }
+        ],
+        "steps": [
+          { "title": "Steep fragrant light jaggery syrup", "instruction": "Dissolve date sugar/jaggery with water, cardamom, and saffron lightly for 5 minutes cleanly.", "timer_seconds": 300 },
+          { "title": "Bring soft high-protein dough together", "instruction": "Combine skim milk powder, almond flour, whole-wheat flour, pinch of baking powder, and warm skim milk.", "timer_seconds": 240 },
+          { "title": "Roll uniform smooth balls", "instruction": "Form smooth crack-free balls cleanly with moist hands.", "timer_seconds": null },
+          { "title": "Roast golden in paniyaram pan", "instruction": "Brush appe wells lightly with the 2 tsp ghee and roll balls slowly over low flame until browned all around.", "timer_seconds": 600 },
+          { "title": "Steep covered warm", "instruction": "Plunge browned bites directly into warm light syrup until soft and plump.", "timer_seconds": 1500 }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "alphonso-mango-chia-parfait",
+    "title": "Alphonso Mango Chia Parfait",
+    "description": "Creamy chilled vanilla chia seed pudding layered generously with ripe golden mango puree and crisp toasted pistachios.",
+    "cuisine": "Global",
+    "category": "Desserts",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "servings": 2,
+    "image_url": "",
+    "accent_color": "--color-yellow",
+    "emoji": "🥭",
+    "status": "published",
+    "tags": ["dessert", "no cook", "vegan", "mango", "summer"],
+    "versions": {
+      "normal": {
+        "notes": "Indulgent dessert parfait made rich with full-fat coconut cream and sweetened mango coulis.",
+        "calories": 380,
+        "protein_g": 7.0,
+        "carbs_g": 42.0,
+        "fat_g": 21.0,
+        "fiber_g": 9.5,
+        "ingredients": [
+          { "name": "Black chia seeds", "quantity": 45, "unit": "g", "emoji": "🌱" },
+          { "name": "Full-fat coconut milk", "quantity": 300, "unit": "ml", "emoji": "🥥" },
+          { "name": "Ripe Alphonso mango puree", "quantity": 200, "unit": "g", "emoji": "🥭" },
+          { "name": "Honey or maple syrup", "quantity": 2, "unit": "tbsp", "emoji": "🍯" },
+          { "name": "Vanilla extract & toasted pistachios", "quantity": 2, "unit": "tbsp", "emoji": "🥜" }
+        ],
+        "steps": [
+          { "title": "Whisk coconut chia base", "instruction": "Stir chia seeds thoroughly with coconut milk, honey, and vanilla extract, resting 5 minutes then whisking out any clumps.", "timer_seconds": 300 },
+          { "title": "Chill pudding thick", "instruction": "Refrigerate chia base covered at least 2 hours until pudding sets plush and spoonable.", "timer_seconds": 7200 },
+          { "title": "Blend golden mango puree", "instruction": "Puree ripe cubed mango cleanly until smooth and fragrant.", "timer_seconds": null },
+          { "title": "Layer ribbons in chilled glasses", "instruction": "Alternate thick chia pudding and velvety mango coulis inside clean glass jars.", "timer_seconds": null },
+          { "title": "Top fresh cubes and pistachios", "instruction": "Finish cleanly with fresh mango chunks and crushed salted pistachios.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Swapped coconut cream for protein-rich Greek yogurt + almond milk with zero added honey, relying on ripe sweet mango alone.",
+        "calories": 240,
+        "protein_g": 14.5,
+        "carbs_g": 28.0,
+        "fat_g": 8.0,
+        "fiber_g": 10.5,
+        "ingredients": [
+          { "name": "Chia seeds", "quantity": 45, "unit": "g", "emoji": "🌱" },
+          { "name": "Plain unsweetened almond milk", "quantity": 220, "unit": "ml", "emoji": "🥛" },
+          { "name": "Thick plain Greek yogurt", "quantity": 100, "unit": "g", "emoji": "🥣" },
+          { "name": "Ripe sweet mango puree & cubes", "quantity": 200, "unit": "g", "emoji": "🥭" },
+          { "name": "Crushed pistachios & mint", "quantity": 1, "unit": "tbsp", "emoji": "🌿" }
+        ],
+        "steps": [
+          { "title": "Soak chia in almond milk & yogurt", "instruction": "Whisk chia seeds smoothly into almond milk and vanilla so grains swell without clumps.", "timer_seconds": 300 },
+          { "title": "Set cool pudding in fridge", "instruction": "Chill chia mixture cleanly until thickened into a light gel.", "timer_seconds": 7200 },
+          { "title": "Stir yogurt for extra protein", "instruction": "Fold thick chilled Greek yogurt gently through the set chia pudding.", "timer_seconds": null },
+          { "title": "Puree natural ripe mango", "instruction": "Blend ripe mango cleanly with a squeeze of lime and no added sweetener.", "timer_seconds": null },
+          { "title": "Assemble clean layered jars", "instruction": "Spoon protein chia pudding, golden mango layer, mint, and toasted pistachios neatly on top.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "peanut-banana-oats-bowl",
+    "title": "Peanut Banana Oats Smoothie Bowl",
+    "description": "Thick frozen banana and rolled oats smoothie bowl swirled with roasted peanut butter, cocoa nibs, and fresh banana coins.",
+    "cuisine": "Global",
+    "category": "Healthy",
+    "diet_type": "veg",
+    "difficulty": "easy",
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "servings": 1,
+    "image_url": "",
+    "accent_color": "--color-green",
+    "emoji": "🥣",
+    "status": "published",
+    "tags": ["high protein", "healthy", "breakfast", "no cook", "oats"],
+    "versions": {
+      "normal": {
+        "notes": "Generous classic breakfast smoothie bowl topped freely with peanut butter, crunchy granola, and maple drizzle.",
+        "calories": 510,
+        "protein_g": 18.0,
+        "carbs_g": 64.0,
+        "fat_g": 20.0,
+        "fiber_g": 9.0,
+        "ingredients": [
+          { "name": "Frozen ripe bananas", "quantity": 1.5, "unit": "bananas", "emoji": "🍌" },
+          { "name": "Rolled oats soaked", "quantity": 45, "unit": "g", "emoji": "🌾" },
+          { "name": "Creamy peanut butter", "quantity": 2, "unit": "tbsp", "emoji": "🥜" },
+          { "name": "Whole milk or soy milk", "quantity": 120, "unit": "ml", "emoji": "🥛" },
+          { "name": "Crunchy granola & maple syrup", "quantity": 30, "unit": "g", "emoji": "🍯" }
+        ],
+        "steps": [
+          { "title": "Soften oats briefly", "instruction": "Stir rolled oats with milk 3 minutes beforehand so blades blend them completely silky.", "timer_seconds": 180 },
+          { "title": "Blend thick ice-cream texture", "instruction": "Whizz frozen banana chunks, soaked oats, and half the peanut butter until thick and glossy.", "timer_seconds": null },
+          { "title": "Spoon into chilled bowl", "instruction": "Scrape cold thick mixture carefully into a chilled ceramic bowl.", "timer_seconds": null },
+          { "title": "Swirl warm peanut butter", "instruction": "Drizzle remaining creamy peanut butter and maple syrup across the top cleanly.", "timer_seconds": null },
+          { "title": "Add granola crunch", "instruction": "Top with toasted granola and fresh banana slices and eat chilled right away.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Boosted protein cleanly with plain whey/Greek yogurt, removed maple syrup & granola, and used measured peanut butter + cocoa nibs.",
+        "calories": 385,
+        "protein_g": 31.0,
+        "carbs_g": 45.0,
+        "fat_g": 10.0,
+        "fiber_g": 9.5,
+        "ingredients": [
+          { "name": "Frozen banana", "quantity": 1, "unit": "banana", "emoji": "🍌" },
+          { "name": "Rolled oats", "quantity": 40, "unit": "g", "emoji": "🌾" },
+          { "name": "Plain Greek yogurt or protein scoop", "quantity": 120, "unit": "g", "emoji": "🥣" },
+          { "name": "Natural unsweetened peanut butter", "quantity": 1, "unit": "tbsp", "emoji": "🥜" },
+          { "name": "Unsweetened cocoa nibs & cinnamon", "quantity": 1, "unit": "tbsp", "emoji": "🍫" }
+        ],
+        "steps": [
+          { "title": "Combine thick chilled ingredients", "instruction": "Drop rolled oats, frozen banana slices, Greek yogurt, peanut butter, cinnamon, and a splash of cold water in blender.", "timer_seconds": null },
+          { "title": "Blend cleanly on high", "instruction": "Pulse then blend smooth for 45 seconds using minimal liquid so bowl holds crisp spoon ridges.", "timer_seconds": null },
+          { "title": "Transfer to deep bowl", "instruction": "Spoon rich smoothie cleanly out into a clean breakfast bowl.", "timer_seconds": null },
+          { "title": "Scatter crisp low-sugar toppings", "instruction": "Top neatly with raw unsweetened cocoa nibs, banana coins, and chia sprinkle.", "timer_seconds": null },
+          { "title": "Enjoy cold post-workout", "instruction": "Dig in immediately for balanced slow-release carbs and clean protein.", "timer_seconds": null }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "herb-grilled-chicken-salad",
+    "title": "Herb Grilled Chicken Quinoa Bowl",
+    "description": "Char-grilled lemon herb chicken breast sliced over fluffy tricolor quinoa, crisp cucumber, cherry tomatoes, and bright tahini-yogurt dressing.",
+    "cuisine": "Mediterranean",
+    "category": "Gym Meals",
+    "diet_type": "non-veg",
+    "difficulty": "easy",
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "servings": 2,
+    "image_url": "",
+    "accent_color": "--color-dish-ramen",
+    "emoji": "🥗",
+    "status": "published",
+    "tags": ["high protein", "gym meal", "healthy", "salad", "low carb option"],
+    "versions": {
+      "normal": {
+        "notes": "Generously dressed with olive-oil lemon vinaigrette, toasted pine nuts, and feta crumbles.",
+        "calories": 540,
+        "protein_g": 44.0,
+        "carbs_g": 36.0,
+        "fat_g": 24.0,
+        "fiber_g": 6.5,
+        "ingredients": [
+          { "name": "Skinless chicken breast fillets", "quantity": 340, "unit": "g", "emoji": "🍗" },
+          { "name": "Cooked tricolor quinoa", "quantity": 180, "unit": "g", "emoji": "🌾" },
+          { "name": "Crisp cucumber, greens & cherry tomatoes", "quantity": 220, "unit": "g", "emoji": "🥗" },
+          { "name": "Extra-virgin olive oil lemon dressing", "quantity": 2.5, "unit": "tbsp", "emoji": "🫒" },
+          { "name": "Crumbled feta & toasted nuts", "quantity": 45, "unit": "g", "emoji": "🧀" },
+          { "name": "Dried oregano, garlic & lemon zest", "quantity": 2, "unit": "tsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Marinate chicken herbs cleanly", "instruction": "Rub chicken breasts with 1 tbsp olive oil, garlic, oregano, lemon juice, salt, and pepper.", "timer_seconds": 600 },
+          { "title": "Grill hot sear until juicy", "instruction": "Sear chicken on a hot ridged grill pan 5 minutes per side until cooked through cleanly.", "timer_seconds": 600 },
+          { "title": "Rest meat to lock moisture", "instruction": "Slide chicken to a wooden board and rest 4 minutes before slicing clean strips.", "timer_seconds": 240 },
+          { "title": "Assemble bright salad bowls", "instruction": "Toss crisp mixed greens, cherry tomatoes, cucumber, and fluffy quinoa cleanly in bowls.", "timer_seconds": null },
+          { "title": "Drizzle dressing and serve", "instruction": "Fan warm herb chicken over top, add crumbled feta, nuts, and spoon over citrus dressing.", "timer_seconds": null }
+        ]
+      },
+      "healthy": {
+        "notes": "What changed: Olive oil cut to 1 tsp for searing and rich cheese replaced with light whipped yogurt-lemon herb dressing maximizing lean protein.",
+        "calories": 385,
+        "protein_g": 48.0,
+        "carbs_g": 32.0,
+        "fat_g": 7.5,
+        "fiber_g": 7.5,
+        "ingredients": [
+          { "name": "Skinless chicken breast fillets", "quantity": 380, "unit": "g", "emoji": "🍗" },
+          { "name": "Steamed quinoa", "quantity": 160, "unit": "g", "emoji": "🌾" },
+          { "name": "Crisp romaine, cucumber & tomatoes", "quantity": 260, "unit": "g", "emoji": "🥗" },
+          { "name": "Lemon-herb Greek yogurt dressing", "quantity": 3, "unit": "tbsp", "emoji": "🥣" },
+          { "name": "Olive oil lightly brushed", "quantity": 1, "unit": "tsp", "emoji": "🫒" },
+          { "name": "Oregano, garlic powder & lemon", "quantity": 2, "unit": "tsp", "emoji": "🍋" }
+        ],
+        "steps": [
+          { "title": "Dry-rub chicken herbs briskly", "instruction": "Season chicken fillets evenly with oregano, garlic, smoked paprika, lemon zest, and 1 tsp oil.", "timer_seconds": 300 },
+          { "title": "Grill chicken cleanly", "instruction": "Cook chicken on preheated nonstick grill pan 5 minutes each side until 74°C internal temp.", "timer_seconds": 600 },
+          { "title": "Whisk bright light yogurt dressing", "instruction": "Beat chilled Greek yogurt with fresh lemon juice, water splash, dill, and salt until pourable.", "timer_seconds": null },
+          { "title": "Rest and slice tender strips", "instruction": "Let cooked chicken settle cleanly for 4 minutes on board before slicing on the bias.", "timer_seconds": 240 },
+          { "title": "Layer high-protein meal prep", "instruction": "Pack crisp greens, diced veggies, quinoa, sliced chicken, and creamy yogurt dressing cleanly.", "timer_seconds": null }
+        ]
+      }
+    }
+  }
+]

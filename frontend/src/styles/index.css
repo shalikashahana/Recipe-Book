@@ -305,6 +305,30 @@
       border-color: var(--color-line-strong);
       box-shadow: var(--shadow-hover);
     }
+
+    /* Library 3D book-cover hover tilt (respects reduced motion below) */
+    .rb-book-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition:
+        transform var(--duration-fast) var(--ease-out),
+        border-color var(--duration-hover-out) var(--ease-out),
+        box-shadow var(--duration-fast) var(--ease-out);
+    }
+
+    .rb-book-card:hover {
+      transform: perspective(900px) rotateX(1.5deg) rotateY(-4deg) translateY(-3px);
+      border-color: var(--color-line-strong);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .rb-book-card__img {
+      transition: transform var(--duration-slow) var(--ease-out);
+    }
+
+    .rb-book-card:hover .rb-book-card__img {
+      transform: scale(1.03);
+    }
   }
 
   /* Entrance mascot one-time spatula wave */
@@ -355,7 +379,9 @@
   .rb-btn:hover:not(:disabled),
   .rb-btn:active:not(:disabled),
   .rb-chip:active:not(:disabled),
-  .rb-card--interactive:hover {
+  .rb-card--interactive:hover,
+  .rb-book-card:hover,
+  .rb-book-card:hover .rb-book-card__img {
     transform: none !important;
   }
 }

@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { HERO_DISHES, HERO_SEQUENCE_CONFIG } from '../data/dishes';
-import { useLenis } from '../hooks/useSmoothScroll';
 import { ChefMascot } from './ChefMascot';
 import { Button } from './ui/Button';
 import { Card } from './ui/Card';
@@ -11,6 +11,14 @@ import { Chip } from './ui/Chip';
 gsap.registerPlugin(ScrollTrigger);
 
 const TRUST_CHIPS = ['Healthy versions', 'YouTube tutorials', 'AI tutor'];
+const HERO_RECIPE_SLUGS = {
+  biryani: 'chicken-biryani',
+  burger: 'zinger-chicken-burger',
+  'butter-chicken': 'butter-chicken',
+  'chicken-65': 'chicken-65',
+  pizza: 'margherita-pizza',
+  ramen: 'ramen',
+};
 const { totalFrames, initialLoadCount, introEndFrame, cropWidth, cropHeight } =
   HERO_SEQUENCE_CONFIG;
 
@@ -55,9 +63,9 @@ function getFrameUrl(frameNumber, isMobile) {
  * - Falls back to a static 6-dish poster grid under prefers-reduced-motion or load errors
  */
 export function HeroSequence() {
+  const navigate = useNavigate();
   const sectionRef = useRef(null);
   const canvasRef = useRef(null);
-  const { lenis } = useLenis();
 
   // Mutable animation state kept in refs so RAF & scroll never trigger excess React renders
   const framesRef = useRef(new Array(totalFrames + 1).fill(null));
@@ -337,20 +345,23 @@ export function HeroSequence() {
     };
   }, [prefersReducedMotion, hasLoadError, isInitialReady]);
 
-  const handleExploreClick = () => {
-    const target = document.getElementById('how-it-works');
-    if (!target) return;
+  const navigateToLibrary = () => {
+    const trimmed = searchQuery.trim();
+    navigate(trimmed ? `/library?q=${encodeURIComponent(trimmed)}` : '/library');
+  };
 
-    if (lenis && !prefersReducedMotion) {
-      lenis.scrollTo(target, { offset: -72, duration: 1.0 });
-    } else {
-      target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-    }
+  const handleExploreClick = () => {
+    navigateToLibrary();
   };
 
   const handleSearchSubmit = (event) => {
     event.preventDefault();
-    // UI only in Step 2 — live search connects in Step 3
+    navigateToLibrary();
+  };
+
+  const handleOpenRecipeBook = (dishId) => {
+    const slug = HERO_RECIPE_SLUGS[dishId] || dishId;
+    navigate(`/recipes/${slug}`);
   };
 
   // Fallback Layout (prefers-reduced-motion OR image load failure): static 6-dish poster grid
@@ -437,6 +448,7 @@ export function HeroSequence() {
                   <Button
                     variant="secondary"
                     className="w-full"
+                    onClick={() => handleOpenRecipeBook(dish.id)}
                     style={{
                       borderColor: `color-mix(in oklab, ${dish.accentVar} 40%, transparent)`,
                     }}
@@ -609,6 +621,7 @@ export function HeroSequence() {
                     type="button"
                     variant="primary"
                     className="mt-1 h-12 px-6"
+                    onClick={() => handleOpenRecipeBook(dish.id)}
                     style={{
                       backgroundColor: dish.accentVar,
                       color: 'var(--color-accent-ink)',

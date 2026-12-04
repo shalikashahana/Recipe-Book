@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { NavbarSearch } from './NavbarSearch';
 
 function getUserInitials(user) {
   const source = (user?.displayName || user?.email || 'Chef').trim();
@@ -25,16 +26,22 @@ function getDisplayName(user) {
  */
 export function Navbar({ overlayHero = false }) {
   const navigate = useNavigate();
+  const location = useLocation();
   const { user, logout } = useAuth();
 
   const [isScrolled, setIsScrolled] = useState(false);
   const [overLightSection, setOverLightSection] = useState(false);
-  const [query, setQuery] = useState('');
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [loggingOut, setLoggingOut] = useState(false);
   const [avatarFailed, setAvatarFailed] = useState(false);
 
   const menuContainerRef = useRef(null);
+
+  const isLibraryActive = location.pathname.startsWith('/library');
+  const librarySearchQuery = isLibraryActive
+    ? new URLSearchParams(location.search).get('q') || ''
+    : '';
 
   useEffect(() => {
     setAvatarFailed(false);
@@ -103,23 +110,6 @@ export function Navbar({ overlayHero = false }) {
     };
   }, [menuOpen]);
 
-  const handleSearchSubmit = (event) => {
-    event.preventDefault();
-    // UI only for now — live search connects in Step 3
-  };
-
-  const handleLogout = async () => {
-    if (loggingOut) return;
-    setLoggingOut(true);
-    try {
-      await logout();
-      setMenuOpen(false);
-      navigate('/', { replace: true });
-    } finally {
-      setLoggingOut(false);
-    }
-  };
-
   const useDarkText = !overlayHero || overLightSection;
 
   const headerClasses = useDarkText
@@ -129,10 +119,6 @@ export function Navbar({ overlayHero = false }) {
     : isScrolled
       ? 'border-card/15 bg-ink/72 text-card backdrop-blur-md'
       : 'border-transparent bg-transparent text-card';
-
-  const inputClasses = useDarkText
-    ? 'rb-input h-10 pl-10 pr-4 text-[14px]'
-    : 'rb-input h-10 pl-10 pr-4 text-[14px] border-card/25 bg-ink/40 text-card placeholder:text-card/70 hover:border-card/45 focus:border-card';
 
   const profileTriggerClasses = useDarkText
     ? 'border-line-strong bg-card text-ink hover:border-[color-mix(in_oklab,var(--color-ink)_36%,transparent)] hover:bg-surface'
@@ -164,56 +150,68 @@ export function Navbar({ overlayHero = false }) {
           <span>Recipe Book</span>
         </Link>
 
-        {/* Center: UI-only search bar */}
-        <form
-          onSubmit={handleSearchSubmit}
-          role="search"
-          className="relative hidden max-w-md flex-1 md:block"
-        >
-          <label htmlFor="navbar-search" className="sr-only">
-            Search recipes
-          </label>
-          <svg
-            className={`pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 ${
-              useDarkText ? 'text-muted' : 'text-card/75'
-            }`}
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="11" cy="11" r="8" />
-            <path d="m21 21-4.3-4.3" />
-          </svg>
-          <input
-            id="navbar-search"
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search biryani, pizza, ramen..."
-            className={inputClasses}
+        {/* Center: Live recipe search bar (desktop & tablet) */}
+        <div className="hidden max-w-md flex-1 md:block">
+          <NavbarSearch
+            inputId="navbar-search-desktop"
+            useDarkText={useDarkText}
+            initialQuery={librarySearchQuery}
           />
-        </form>
+        </div>
 
-        {/* Right: Disabled Library link + Account menu or Guest Log in button */}
+        {/* Right: Mobile search trigger, Library link + Account menu or Log in */}
         <nav
-          className="flex shrink-0 items-center gap-3 sm:gap-5"
+          className="flex shrink-0 items-center gap-2 sm:gap-5"
           aria-label="Main navigation"
         >
-          <span
-            aria-disabled="true"
-            title="Recipe Library opens in the next step"
-            className={`inline-flex h-11 cursor-not-allowed items-center px-2 text-[15px] font-medium select-none ${
-              useDarkText ? 'text-muted opacity-65' : 'text-card/70'
+          <button
+            type="button"
+            aria-expanded={mobileSearchOpen}
+            aria-label={mobileSearchOpen ? 'Close search bar' : 'Open search bar'}
+            onClick={() => setMobileSearchOpen((prev) => !prev)}
+            className={`inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-sm border transition-colors duration-fast md:hidden ${
+              useDarkText
+                ? 'border-line bg-card text-ink hover:bg-surface'
+                : 'border-card/30 bg-ink/40 text-card hover:bg-ink/60'
             }`}
           >
-            Library
-          </span>
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+
+          <Link
+            to="/library"
+            aria-current={isLibraryActive ? 'page' : undefined}
+            className={`relative inline-flex h-11 items-center px-2 text-[15px] font-medium transition-colors duration-fast ${
+              useDarkText
+                ? isLibraryActive
+                  ? 'text-ink'
+                  : 'text-ink/85 hover:text-accent'
+                : isLibraryActive
+                  ? 'text-card'
+                  : 'text-card/90 hover:text-card'
+            }`}
+          >
+            <span>Library</span>
+            {isLibraryActive && (
+              <span
+                className="absolute inset-x-2 bottom-2 h-0.5 rounded-pill bg-accent"
+                aria-hidden="true"
+              />
+            )}
+          </Link>
 
           {user ? (
             <div ref={menuContainerRef} className="relative">
@@ -315,6 +313,24 @@ export function Navbar({ overlayHero = false }) {
           )}
         </nav>
       </div>
+
+      {mobileSearchOpen && (
+        <div
+          className={`border-b px-4 py-3 md:hidden ${
+            useDarkText
+              ? 'border-line bg-bg text-ink'
+              : 'border-card/15 bg-ink/90 text-card backdrop-blur-md'
+          }`}
+        >
+          <NavbarSearch
+            inputId="navbar-search-mobile"
+            useDarkText={useDarkText}
+            initialQuery={librarySearchQuery}
+            autoFocus
+            onNavigate={() => setMobileSearchOpen(false)}
+          />
+        </div>
+      )}
     </header>
   );
 }

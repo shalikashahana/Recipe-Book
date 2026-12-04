@@ -7,13 +7,17 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import settings
 from app.routes.auth import router as auth_router
+from app.routes.recipes import router as recipes_router
+from app.routes.search import router as search_router
 from app.services.auth import init_firebase_admin
+from app.services.supabase_client import get_supabase_client
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Initialize Firebase Admin safely on startup without crashing when unconfigured."""
+    """Initialize external clients safely on startup without crashing when unconfigured."""
     init_firebase_admin()
+    get_supabase_client()
     yield
 
 
@@ -35,6 +39,8 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
+app.include_router(recipes_router)
+app.include_router(search_router)
 
 
 @app.get("/health", tags=["system"])
